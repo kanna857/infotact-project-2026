@@ -1,0 +1,58 @@
+{
+  "experiment_id": "task17_pilot_m03_aoa10_20261211T054209Z_34ef94f5",
+  "epochs_completed": 5,
+  "planned_epochs": 5,
+  "stopped_early": false,
+  "stop_reason": null,
+  "test_partition_accessed": false,
+  "initial_train_eval": {
+    "wall_bc": 1.0000997210824834,
+    "inflow_bc": 1.257300010765212e-05,
+    "outflow_bc": 7.673173226811038e-06,
+    "data": 16.983938250946217,
+    "continuity": 2.0990327946552536e-06,
+    "momentum_x": 5.794192115261415e-06,
+    "momentum_y": 7.567831151458905e-07,
+    "energy": 2.2115214588847996e-06,
+    "total_loss": 2.698524653879924
+  },
+  "final_train_eval": {
+    "wall_bc": 0.002653457149709925,
+    "inflow_bc": 0.0004131332529652006,
+    "outflow_bc": 4.055466024006143e-05,
+    "data": 9.699816977337871,
+    "continuity": 0.0034636152953361568,
+    "momentum_x": 0.0012034742515536771,
+    "momentum_y": 0.0006205574528934747,
+    "energy": 0.0035303583622791146,
+    "total_loss": 0.9819068481587647
+  },
+  "initial_val_eval": {
+    "wall_bc": 1.000071886742081,
+    "inflow_bc": 1.9959189305086997e-05,
+    "outflow_bc": 1.1462005223692442e-05,
+    "data": 24.686706404249655,
+    "total_loss": 3.4687739483615756
+  },
+  "final_val_eval": {
+    "wall_bc": 0.0001982188899924166,
+    "inflow_bc": 0.00014962237553018976,
+    "outflow_bc": 2.3610458516584248e-05,
+    "data": 10.804907622363876,
+    "total_loss": 1.080862213960427
+  },
+  "best_val_total_loss": 1.080862213960427,
+  "best_val_epoch": 5,
+  "checkpoints": {
+    "initial": "results\\experiments\\task17_pilot_m03_aoa10_20261211T054209Z_34ef94f5\\checkpoints\\initial_model.pt",
+    "best_val": "results\\experiments\\task17_pilot_m03_aoa10_20261211T054209Z_34ef94f5\\checkpoints\\best_val_model.pt",
+    "final_pilot": "results\\experiments\\task17_pilot_m03_aoa10_20261211T054209Z_34ef94f5\\checkpoints\\final_pilot_model.pt"
+  },
+  "artifacts": {
+    "experiment_dir": "results\\experiments\\task17_pilot_m03_aoa10_20261211T054209Z_34ef94f5",
+    "manifest": "results\\experiments\\task17_pilot_m03_aoa10_20261211T054209Z_34ef94f5\\experiment_manifest.json",
+    "training_config": "results\\experiments\\task17_pilot_m03_aoa10_20261211T054209Z_34ef94f5\\training_config.json",
+    "metrics_jsonl": "results\\experiments\\task17_pilot_m03_aoa10_20261211T054209Z_34ef94f5\\metrics.jsonl",
+    "epoch_csv": "results\\experiments\\task17_pilot_m03_aoa10_20261211T054209Z_34ef94f5\\epoch_metrics.csv"
+  }
+}

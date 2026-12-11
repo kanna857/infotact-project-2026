@@ -1,0 +1,200 @@
+{
+  "schema_version": "1.0",
+  "run_id": "task17_pilot_m03_aoa10_20261211T054209Z_34ef94f5",
+  "created_utc": "2026-12-11T05:42:12.636836+00:00",
+  "mode": "controlled_pilot_training",
+  "training_executed": true,
+  "optimizer_step_called": true,
+  "checkpoints_saved": true,
+  "sa_transport_status": "PROVISIONAL_INCONCLUSIVE_DISABLED",
+  "environment": {
+    "os": "Windows-11-10.0.26300-SP0",
+    "python_version": "3.14.0",
+    "python_executable": "C:\\Python314\\python.exe",
+    "pytorch_version": "2.13.0+cpu",
+    "numpy_version": "2.4.4",
+    "device": "cpu",
+    "cuda_available": false,
+    "cuda_device_count": 0,
+    "reference_dtype": "float64",
+    "comparison_dtype": "float32"
+  },
+  "model": {
+    "class": "Stage1BaselinePINN",
+    "config": {
+      "hidden_width": 128,
+      "hidden_depth": 6,
+      "activation": "silu",
+      "coord_far_scale": 150.0,
+      "t_min_nd": 0.1,
+      "p_min_nd": 0.1,
+      "wall_damping_d0_nd": 0.01,
+      "dtype": "torch.float64",
+      "output_init_gain": 0.1
+    },
+    "parameter_summary": {
+      "total_parameters": 84485,
+      "trainable_parameters": 84485,
+      "weight_bytes": 675880
+    }
+  },
+  "dataset": {
+    "case_id": "Baseline_NACA_0012_M03_AoA10",
+    "operating_condition": {
+      "mach": 0.3,
+      "aoa_deg": 10.0,
+      "re_c": 3039924.39
+    },
+    "source_checksums_sha256": {
+      "csv": "3D37A19DBD85F4426E1AEA4E36E4961DABBDB228B685F39CA209795955E27328",
+      "cas": "6904FB70BB8F6B3008E1F27D446946B3EDC8AEED30A5695120A2B099BAAED163",
+      "dat": "DB48E2C10955DE1A17F3A40C38492E8FFCFF81B77E0EBDE5E800E029186D34AD"
+    }
+  },
+  "split_metadata": {
+    "method": "physical_regime_spatial_blocks_with_mesh_hop_buffer",
+    "seed": 42,
+    "buffer_hops": 2,
+    "total_cells": 593208,
+    "counts": {
+      "train": 491506,
+      "val": 39290,
+      "test": 50905,
+      "buffer": 11507
+    },
+    "percentages": {
+      "train": 82.8555919677415,
+      "val": 6.623309193402651,
+      "test": 8.581307062615474,
+      "buffer": 1.9397917762403745
+    },
+    "labels_sha256": "B328716168FCB59C02730F465B34061C9E086A12C44D8E40B22FEC8B69EC6F3B"
+  },
+  "physics_constants": {
+    "c": 0.4350000023841858,
+    "u_inf": 102.0225276220302,
+    "rho_inf": 1.225701948054398,
+    "p_inf": 101325.0000000004,
+    "t_inf": 288.0000000000019,
+    "mu_ref": 1.7894e-05,
+    "cp": 1006.429992675781,
+    "k_lam": 0.02419999986886978,
+    "r_gas": 287.03790283203125,
+    "pr_t": 0.85,
+    "aoa_deg": 10.0,
+    "nut_ff_inflow": 0.0004790704628770029
+  },
+  "training_configuration": {
+    "experiment_name": "task17_pilot_m03_aoa10_20261211T054209Z_34ef94f5",
+    "device": "cpu",
+    "reference_dtype": "float64",
+    "comparison_dtype": "float32",
+    "model": {
+      "hidden_width": 128,
+      "hidden_depth": 6,
+      "activation": "silu",
+      "coord_far_scale": 150.0,
+      "t_min_nd": 0.1,
+      "p_min_nd": 0.1,
+      "wall_damping_d0_nd": 0.01,
+      "dtype": "torch.float64",
+      "output_init_gain": 0.1
+    },
+    "loss_weights": {
+      "continuity": 1.0,
+      "momentum_x": 1.0,
+      "momentum_y": 1.0,
+      "energy": 1.0,
+      "wall_bc": 1.0,
+      "inflow_bc": 1.0,
+      "outflow_bc": 1.0,
+      "data": 0.1,
+      "enable_sa_transport": false
+    },
+    "seeds": {
+      "python_seed": 42,
+      "numpy_seed": 42,
+      "torch_seed": 42,
+      "split_seed": 42,
+      "collocation_seed": 1042,
+      "boundary_seed": 2042,
+      "deterministic_algorithms": true,
+      "warn_only": true
+    },
+    "scheduler": {
+      "name": "reduce_on_plateau",
+      "initial_lr": 0.001,
+      "min_lr": 1e-06,
+      "factor": 0.5,
+      "patience": 2,
+      "t_max": 5000,
+      "step_size": 1000,
+      "gamma": 0.5
+    },
+    "early_stopping": {
+      "metric_name": "val_total_loss",
+      "patience": 5,
+      "min_delta": 1e-09,
+      "mode": "min"
+    },
+    "grad_clip": {
+      "enabled": true,
+      "max_norm": 5.0,
+      "norm_type": 2.0,
+      "warn_norm_threshold": 50.0,
+      "error_on_nonfinite": true
+    },
+    "collocation": {
+      "total_points": 2048,
+      "boundary_layer_fraction": 0.5,
+      "wake_fraction": 0.3,
+      "far_field_fraction": 0.2,
+      "boundary_layer_x_range": [
+        -0.15,
+        1.25
+      ],
+      "boundary_layer_y_range": [
+        -0.25,
+        0.25
+      ],
+      "wake_x_range": [
+        0.95,
+        4.0
+      ],
+      "wake_y_range": [
+        -0.5,
+        0.5
+      ],
+      "far_field_radius_range": [
+        1.5,
+        40.0
+      ],
+      "min_wall_dist_nd": 0.0001
+    },
+    "batches": {
+      "train_data_batch_size": 1024,
+      "val_data_batch_size": 2048,
+      "test_data_batch_size": 1024,
+      "wall_batch_size": 128,
+      "inflow_batch_size": 128,
+      "outflow_batch_size": 128,
+      "buffer_hops": 2
+    },
+    "trailing_edge_diag": {
+      "x_nd_min": 0.98,
+      "x_nd_max": 1.15,
+      "abs_y_nd_max": 0.025,
+      "discard_samples": false
+    },
+    "max_planned_epochs": 0
+  },
+  "extra_metadata": {
+    "task": "Task 17 Controlled Stage 1 Pilot",
+    "mode": "controlled_pilot_training",
+    "planned_epochs": 5,
+    "steps_per_epoch": 20,
+    "provisional_energy_formulation": "Enabled as provisional total-energy PDE residual (Task 14/15 caveat retained)",
+    "test_partition_accessed": false
+  },
+  "manifest_sha256": "187E464005EC76F025C89E3753F7EC314119D5A54378D9182161FC2F3787349C"
+}

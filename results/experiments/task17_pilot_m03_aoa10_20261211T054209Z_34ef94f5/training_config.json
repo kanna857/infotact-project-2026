@@ -1,0 +1,109 @@
+{
+  "experiment_prefix": "task17_pilot_m03_aoa10",
+  "epochs": 5,
+  "steps_per_epoch": 20,
+  "collocation_batch_size": 512,
+  "eval_data_batch_size": 2048,
+  "eval_collocation_points": 512,
+  "severe_loss_threshold": 100000000.0,
+  "base_experiments_dir": "results/experiments",
+  "device": "cpu",
+  "reference_dtype": "float64",
+  "model": {
+    "hidden_width": 128,
+    "hidden_depth": 6,
+    "activation": "silu",
+    "coord_far_scale": 150.0,
+    "t_min_nd": 0.1,
+    "p_min_nd": 0.1,
+    "wall_damping_d0_nd": 0.01,
+    "dtype": "torch.float64",
+    "output_init_gain": 0.1
+  },
+  "loss_weights": {
+    "continuity": 1.0,
+    "momentum_x": 1.0,
+    "momentum_y": 1.0,
+    "energy": 1.0,
+    "wall_bc": 1.0,
+    "inflow_bc": 1.0,
+    "outflow_bc": 1.0,
+    "data": 0.1,
+    "enable_sa_transport": false
+  },
+  "seeds": {
+    "python_seed": 42,
+    "numpy_seed": 42,
+    "torch_seed": 42,
+    "split_seed": 42,
+    "collocation_seed": 1042,
+    "boundary_seed": 2042,
+    "deterministic_algorithms": true,
+    "warn_only": true
+  },
+  "scheduler": {
+    "name": "reduce_on_plateau",
+    "initial_lr": 0.001,
+    "min_lr": 1e-06,
+    "factor": 0.5,
+    "patience": 2,
+    "t_max": 5000,
+    "step_size": 1000,
+    "gamma": 0.5
+  },
+  "early_stopping": {
+    "metric_name": "val_total_loss",
+    "patience": 5,
+    "min_delta": 1e-09,
+    "mode": "min"
+  },
+  "grad_clip": {
+    "enabled": true,
+    "max_norm": 5.0,
+    "norm_type": 2.0,
+    "warn_norm_threshold": 50.0,
+    "error_on_nonfinite": true
+  },
+  "collocation": {
+    "total_points": 2048,
+    "boundary_layer_fraction": 0.5,
+    "wake_fraction": 0.3,
+    "far_field_fraction": 0.2,
+    "boundary_layer_x_range": [
+      -0.15,
+      1.25
+    ],
+    "boundary_layer_y_range": [
+      -0.25,
+      0.25
+    ],
+    "wake_x_range": [
+      0.95,
+      4.0
+    ],
+    "wake_y_range": [
+      -0.5,
+      0.5
+    ],
+    "far_field_radius_range": [
+      1.5,
+      40.0
+    ],
+    "min_wall_dist_nd": 0.0001
+  },
+  "batches": {
+    "train_data_batch_size": 1024,
+    "val_data_batch_size": 2048,
+    "test_data_batch_size": 1024,
+    "wall_batch_size": 128,
+    "inflow_batch_size": 128,
+    "outflow_batch_size": 128,
+    "buffer_hops": 2
+  },
+  "trailing_edge_diag": {
+    "x_nd_min": 0.98,
+    "x_nd_max": 1.15,
+    "abs_y_nd_max": 0.025,
+    "discard_samples": false
+  }
+}

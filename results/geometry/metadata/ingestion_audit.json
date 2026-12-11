@@ -1,0 +1,194 @@
+{
+  "stl": {
+    "geometry_id": "synthetic_blade_demo",
+    "mesh_format": "stl",
+    "representation_kind": "surface_only",
+    "units": "UNKNOWN",
+    "is_synthetic": false,
+    "provenance_label": "EXTERNAL_IMPORTED_MESH",
+    "vertex_count": 7656,
+    "face_count": 2552,
+    "volume_cell_count": 0,
+    "volume_cell_type": null,
+    "bounding_box": {
+      "min": [
+        -0.35,
+        0.0,
+        -0.0933543154248
+      ],
+      "max": [
+        0.65,
+        2.5,
+        0.167836083696
+      ],
+      "extent": [
+        1.0,
+        2.5,
+        0.2611903991208
+      ],
+      "centroid": [
+        0.15000000000000002,
+        1.25,
+        0.037240884135600005
+      ]
+    },
+    "coordinate_ranges": {
+      "x": [
+        -0.35,
+        0.65
+      ],
+      "y": [
+        0.0,
+        2.5
+      ],
+      "z": [
+        -0.0933543154248,
+        0.167836083696
+      ]
+    }
+  },
+  "obj": {
+    "geometry_id": "synthetic_blade_demo",
+    "mesh_format": "obj",
+    "representation_kind": "surface_only",
+    "units": "UNKNOWN",
+    "is_synthetic": false,
+    "provenance_label": "EXTERNAL_IMPORTED_MESH",
+    "vertex_count": 1278,
+    "face_count": 2552,
+    "volume_cell_count": 0,
+    "volume_cell_type": null,
+    "bounding_box": {
+      "min": [
+        -0.35,
+        0.0,
+        -0.0933543154248
+      ],
+      "max": [
+        0.65,
+        2.5,
+        0.167836083696
+      ],
+      "extent": [
+        1.0,
+        2.5,
+        0.2611903991208
+      ],
+      "centroid": [
+        0.15000000000000002,
+        1.25,
+        0.037240884135600005
+      ]
+    },
+    "coordinate_ranges": {
+      "x": [
+        -0.35,
+        0.65
+      ],
+      "y": [
+        0.0,
+        2.5
+      ],
+      "z": [
+        -0.0933543154248,
+        0.167836083696
+      ]
+    }
+  },
+  "ply": {
+    "geometry_id": "synthetic_blade_demo",
+    "mesh_format": "ply",
+    "representation_kind": "surface_only",
+    "units": "UNKNOWN",
+    "is_synthetic": false,
+    "provenance_label": "EXTERNAL_IMPORTED_MESH",
+    "vertex_count": 1278,
+    "face_count": 2552,
+    "volume_cell_count": 0,
+    "volume_cell_type": null,
+    "bounding_box": {
+      "min": [
+        -0.35,
+        0.0,
+        -0.0933543154248
+      ],
+      "max": [
+        0.65,
+        2.5,
+        0.167836083696
+      ],
+      "extent": [
+        1.0,
+        2.5,
+        0.2611903991208
+      ],
+      "centroid": [
+        0.15000000000000002,
+        1.25,
+        0.037240884135600005
+      ]
+    },
+    "coordinate_ranges": {
+      "x": [
+        -0.35,
+        0.65
+      ],
+      "y": [
+        0.0,
+        2.5
+      ],
+      "z": [
+        -0.0933543154248,
+        0.167836083696
+      ]
+    }
+  },
+  "vtk": {
+    "geometry_id": "synthetic_blade_demo",
+    "mesh_format": "vtk",
+    "representation_kind": "surface_only",
+    "units": "UNKNOWN",
+    "is_synthetic": false,
+    "provenance_label": "EXTERNAL_IMPORTED_MESH",
+    "vertex_count": 1278,
+    "face_count": 2552,
+    "volume_cell_count": 0,
+    "volume_cell_type": null,
+    "bounding_box": {
+      "min": [
+        -0.35,
+        0.0,
+        -0.0933543154248
+      ],
+      "max": [
+        0.65,
+        2.5,
+        0.167836083696
+      ],
+      "extent": [
+        1.0,
+        2.5,
+        0.2611903991208
+      ],
+      "centroid": [
+        0.15000000000000002,
+        1.25,
+        0.037240884135600005
+      ]
+    },
+    "coordinate_ranges": {
+      "x": [
+        -0.35,
+        0.65
+      ],
+      "y": [
+        0.0,
+        2.5
+      ],
+      "z": [
+        -0.0933543154248,
+        0.167836083696
+      ]
+    }
+  }
+}

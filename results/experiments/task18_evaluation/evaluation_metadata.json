@@ -1,0 +1,114 @@
+{
+  "task": "Task 18 Pilot Evaluation and Aerodynamic Validation",
+  "evaluated_utc": "2026-12-11T06:08:05.641249+00:00",
+  "runtime_s": 173.00759789999574,
+  "device": "cpu",
+  "dtype": "float64",
+  "training_executed": false,
+  "optimizer_steps_executed": 0,
+  "weights_sha256_before": "48D40886142DED21EA6727BBA12E7CBDB7E5CBB6E2B354EEA24EAFD0D2D5DC86",
+  "weights_sha256_after": "48D40886142DED21EA6727BBA12E7CBDB7E5CBB6E2B354EEA24EAFD0D2D5DC86",
+  "max_parameter_delta": 0.0,
+  "checkpoint": {
+    "path": "results\\experiments\\task17_pilot_m03_aoa10_20261211T054209Z_34ef94f5\\checkpoints\\best_val_model.pt",
+    "sha256": "DCC41C9A66FF92CBC31ADA854852119B1EC9F9C45439A42D7E4338B4E28373FF",
+    "experiment_id": "task17_pilot_m03_aoa10_20261211T054209Z_34ef94f5",
+    "checkpoint_label": "best_val",
+    "epoch": 5,
+    "dtype": "torch.float64",
+    "device": "cpu",
+    "saved_utc": "2026-12-11T05:44:42.541573+00:00",
+    "logged_metrics": {
+      "train_eval": {
+        "wall_bc": 0.002653457149709925,
+        "inflow_bc": 0.0004131332529652006,
+        "outflow_bc": 4.055466024006143e-05,
+        "data": 9.699816977337871,
+        "continuity": 0.0034636152953361568,
+        "momentum_x": 0.0012034742515536771,
+        "momentum_y": 0.0006205574528934747,
+        "energy": 0.0035303583622791146,
+        "total_loss": 0.9819068481587647
+      },
+      "val_eval": {
+        "wall_bc": 0.0001982188899924166,
+        "inflow_bc": 0.00014962237553018976,
+        "outflow_bc": 2.3610458516584248e-05,
+        "data": 10.804907622363876,
+        "total_loss": 1.080862213960427
+      }
+    },
+    "model_weights_sha256": "48D40886142DED21EA6727BBA12E7CBDB7E5CBB6E2B354EEA24EAFD0D2D5DC86",
+    "parameter_summary": {
+      "total_parameters": 84485,
+      "trainable_parameters": 0,
+      "weight_bytes": 675880
+    }
+  },
+  "split_audit": {
+    "task17_experiment_id": "task17_pilot_m03_aoa10_20261211T054209Z_34ef94f5",
+    "task17_test_partition_accessed": false,
+    "task17_logged_phases": [
+      "epoch_summary",
+      "initial_eval"
+    ],
+    "labels_sha256": "B328716168FCB59C02730F465B34061C9E086A12C44D8E40B22FEC8B69EC6F3B",
+    "total_cells": 593208,
+    "counts": {
+      "train": 491506,
+      "val": 39290,
+      "test": 50905,
+      "buffer": 11507
+    },
+    "percentages": {
+      "train": 82.8555919677415,
+      "val": 6.623309193402651,
+      "test": 8.581307062615474,
+      "buffer": 1.9397917762403745
+    },
+    "test_count": 50905,
+    "overlap_checks": {
+      "train_val": 0,
+      "train_test": 0,
+      "val_test": 0,
+      "train_buffer": 0,
+      "val_buffer": 0,
+      "test_buffer": 0
+    },
+    "test_regime_counts": {
+      "far_field_outer": 11549,
+      "leading_edge_suction": 805,
+      "upper_lower_bl_near": 28939,
+      "wake_region": 9612
+    }
+  },
+  "roi_visualization_info": {
+    "n_roi_cells": 372070,
+    "n_triangles": 735926,
+    "n_masked_triangles": 2433,
+    "method": "matplotlib.tri.Triangulation on cell centroids (interpolated visualization, not native Fluent contour)"
+  },
+  "limitations": [
+    "Only one CFD operating condition is currently available (NACA 0012, M=0.3, AoA=10 deg).",
+    "Task 17 used only a five-epoch pilot (100 optimizer steps total).",
+    "The current execution environment is CPU-only (CUDA unavailable).",
+    "The total-energy formulation remains provisional pending native Fluent flag confirmation.",
+    "The full Spalart-Allmaras transport PDE remains disabled (PROVISIONAL_INCONCLUSIVE).",
+    "The evaluation compares against CFD reference data, not experimental wind-tunnel measurements.",
+    "A single-condition test evaluation does not establish generalization to unseen Mach numbers or angles of attack."
+  ],
+  "figures": {
+    "01_cfd_pressure_contour": "results\\experiments\\task18_evaluation\\figures\\01_cfd_pressure_contour.png",
+    "02_pred_pressure_contour": "results\\experiments\\task18_evaluation\\figures\\02_pred_pressure_contour.png",
+    "03_abs_pressure_error_contour": "results\\experiments\\task18_evaluation\\figures\\03_abs_pressure_error_contour.png",
+    "04_cfd_x_velocity_contour": "results\\experiments\\task18_evaluation\\figures\\04_cfd_x_velocity_contour.png",
+    "05_pred_x_velocity_contour": "results\\experiments\\task18_evaluation\\figures\\05_pred_x_velocity_contour.png",
+    "06_abs_x_velocity_error_contour": "results\\experiments\\task18_evaluation\\figures\\06_abs_x_velocity_error_contour.png",
+    "07_cfd_y_velocity_contour": "results\\experiments\\task18_evaluation\\figures\\07_cfd_y_velocity_contour.png",
+    "08_pred_y_velocity_contour": "results\\experiments\\task18_evaluation\\figures\\08_pred_y_velocity_contour.png",
+    "09_abs_y_velocity_error_contour": "results\\experiments\\task18_evaluation\\figures\\09_abs_y_velocity_error_contour.png",
+    "10_cp_validation": "results\\experiments\\task18_evaluation\\figures\\10_cp_validation.png",
+    "11_physics_residual_distributions": "results\\experiments\\task18_evaluation\\figures\\11_physics_residual_distributions.png",
+    "12_trailing_edge_wake_comparison": "results\\experiments\\task18_evaluation\\figures\\12_trailing_edge_wake_comparison.png"
+  }
+}

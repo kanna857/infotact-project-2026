@@ -1,0 +1,79 @@
+{
+  "window_definition_m": {
+    "x_range": [
+      0.4,
+      0.55
+    ],
+    "y_range": [
+      -0.04,
+      0.04
+    ]
+  },
+  "c_grid_seam_window_m": {
+    "x_range": [
+      0.425,
+      0.48
+    ],
+    "y_range": [
+      -0.011,
+      0.011
+    ]
+  },
+  "test_partition_trailing_edge_subset": {
+    "n_cells": 0,
+    "pressure_pa": null,
+    "velocity_magnitude_ms": null,
+    "residuals": null
+  },
+  "test_partition_seam_subset": {
+    "n_cells": 0,
+    "velocity_magnitude_ms": null
+  },
+  "full_roi_trailing_edge_visual_slice": {
+    "n_cells": 123925,
+    "velocity_magnitude_ms": {
+      "variable": "roi_te_vmag",
+      "unit": "m/s",
+      "n_samples": 123925,
+      "mae": 48.74049593578971,
+      "mean_absolute_error": 48.74049593578971,
+      "rmse": 56.42897465357805,
+      "relative_l2_error": 0.8940398130235638,
+      "max_absolute_error": 97.89413813626534,
+      "ref_min": 0.007946974384140831,
+      "ref_max": 103.56667889921415,
+      "ref_mean": 56.20692244988511,
+      "pred_min": 1.0954922917784062,
+      "pred_max": 13.116944867080466,
+      "pred_mean": 7.869384560834939,
+      "note": null
+    },
+    "pressure_pa": {
+      "variable": "roi_te_p",
+      "unit": "Pa",
+      "n_samples": 123925,
+      "mae": 1115.445864028803,
+      "mean_absolute_error": 1115.445864028803,
+      "rmse": 1135.7375915281307,
+      "relative_l2_error": 0.011122847901501047,
+      "max_absolute_error": 1407.6545187513693,
+      "ref_min": 101130.18534293528,
+      "ref_max": 102401.6357469057,
+      "ref_mean": 102108.29461375474,
+      "pred_min": 100955.4203699554,
+      "pred_max": 101048.80389336223,
+      "pred_mean": 100992.84874972595,
+      "note": null
+    },
+    "continuity_residual": {
+      "residual": "roi_te_continuity",
+      "status": "VERIFIED_OPERATOR",
+      "n_samples": 123925,
+      "mean_abs": 0.04642999292474411,
+      "median_abs": 0.04628899447472992,
+      "p95_abs": 0.08986586207460759,
+      "max_abs": 0.12034842461149997,
+      "rmse": 0.05110965816487244
+    }
+  }
+}

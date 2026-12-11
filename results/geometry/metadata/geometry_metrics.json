@@ -1,0 +1,108 @@
+{
+  "geometry_id": "synthetic_twisted_blade_demo_v1",
+  "mesh_format": "procedural_surface",
+  "representation_kind": "surface_only",
+  "units": "synthetic_meters_demo",
+  "is_synthetic": true,
+  "provenance_label": "SYNTHETIC_DEMONSTRATION_GEOMETRY_NOT_REAL_CAD",
+  "vertex_count": 1278,
+  "face_count": 2552,
+  "volume_cell_count": 0,
+  "volume_cell_type": null,
+  "bounding_box": {
+    "min": [
+      -0.35,
+      0.0,
+      -0.0933543154247817
+    ],
+    "max": [
+      0.65,
+      2.5,
+      0.16783608369595598
+    ],
+    "extent": [
+      1.0,
+      2.5,
+      0.2611903991207377
+    ],
+    "centroid": [
+      0.15000000000000002,
+      1.25,
+      0.03724088413558714
+    ]
+  },
+  "coordinate_ranges": {
+    "x": [
+      -0.35,
+      0.65
+    ],
+    "y": [
+      0.0,
+      2.5
+    ],
+    "z": [
+      -0.0933543154247817,
+      0.16783608369595598
+    ]
+  },
+  "is_valid": true,
+  "is_watertight": true,
+  "is_manifold": true,
+  "enclosed_or_cell_volume": 0.09501024376003739,
+  "volume_status": "computed",
+  "density_stats": {
+    "edge_length_min": 0.0028193411068082193,
+    "edge_length_mean": 0.07849716317734344,
+    "edge_length_median": 0.08956808154286727,
+    "edge_length_max": 0.5015974481593781,
+    "face_area_min": 2.2096945118572908e-05,
+    "face_area_mean": 0.0016161663792163676,
+    "face_area_max": 0.004787249869508415,
+    "total_surface_area": 4.12445659976017
+  },
+  "validation_summary": {
+    "geometry_id": "synthetic_twisted_blade_demo_v1",
+    "is_valid": true,
+    "is_watertight": true,
+    "is_manifold": true,
+    "fatal_errors": [],
+    "warnings": [],
+    "stats": {
+      "vertex_count": 1278,
+      "face_count": 2552,
+      "volume_cell_count": 0,
+      "duplicate_vertices": 0,
+      "isolated_vertices": 0,
+      "zero_area_faces": 0,
+      "unique_edges": 3828,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "connected_components": 1,
+      "non_positive_volume_cells": 0,
+      "min_face_area": 2.2096945118572908e-05,
+      "total_surface_area": 4.12445659976017
+    }
+  },
+  "surface_zones": {
+    "geometry_id": "synthetic_twisted_blade_demo_v1",
+    "identification_method": "procedural_parametric_construction",
+    "zone_counts": {
+      "blade_root": 44,
+      "blade_tip": 44,
+      "leading_edge": 504,
+      "pressure_side": 728,
+      "suction_side": 728,
+      "trailing_edge": 504
+    },
+    "mean_confidence": 1.0,
+    "notes": "Exact tags derived deterministically from synthetic blade construction."
+  },
+  "zone_surface_areas": {
+    "blade_root": 0.09815445022693277,
+    "blade_tip": 0.021077407064552196,
+    "leading_edge": 0.46662368532109844,
+    "pressure_side": 1.5529272624518717,
+    "suction_side": 1.580912282978422,
+    "trailing_edge": 0.40476151171729263
+  }
+}

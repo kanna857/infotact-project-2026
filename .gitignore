@@ -15,3 +15,9 @@ datasets/processed/naca0012_cell_data.csv
 results/checkpoints/*.pt
 results/checkpoints/*.pth
 results/checkpoints/*.ckpt
+
+# Node.js / Vite frontend dependencies and build outputs
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+*.tsbuildinfo

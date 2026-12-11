@@ -1,0 +1,41 @@
+{
+  "python_version": "3.14.0",
+  "packages": {
+    "numpy": {
+      "installed": true,
+      "version": "2.4.4"
+    },
+    "scipy": {
+      "installed": true,
+      "version": "1.17.1"
+    },
+    "torch": {
+      "installed": true,
+      "version": "2.13.0+cpu"
+    },
+    "matplotlib": {
+      "installed": true,
+      "version": "3.11.0"
+    },
+    "vtk": {
+      "installed": false,
+      "error": "ModuleNotFoundError: No module named 'vtk'"
+    },
+    "pyvista": {
+      "installed": false,
+      "error": "ModuleNotFoundError: No module named 'pyvista'"
+    },
+    "meshio": {
+      "installed": false,
+      "error": "ModuleNotFoundError: No module named 'meshio'"
+    },
+    "trimesh": {
+      "installed": false,
+      "error": "ModuleNotFoundError: No module named 'trimesh'"
+    },
+    "plotly": {
+      "installed": false,
+      "error": "ModuleNotFoundError: No module named 'plotly'"
+    }
+  }
+}

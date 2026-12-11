@@ -1,0 +1,81 @@
+{
+  "purpose": "M2_thermal_smoke_test_only",
+  "runtime_s": 1.805912800016813,
+  "steps_completed": 5,
+  "deepxde_available": false,
+  "deepxde_status": "PENDING_NOT_INSTALLED",
+  "dtype": "float64",
+  "checkpoint_path": "results\\experiments\\m2_thermal_smoke\\thermal_smoke_checkpoint.pt",
+  "initial_step": {
+    "step": 1,
+    "total_loss": 0.2277360058732855,
+    "L_pde": 2.141896417110943e-06,
+    "L_initial": 0.1401027344212382,
+    "L_dirichlet": 1.1543657856011456e-05,
+    "L_neumann": 0.08760588152765031,
+    "L_robin": 1.3704370123850645e-05,
+    "grad_norm": 0.10369178596874574
+  },
+  "final_step": {
+    "step": 5,
+    "total_loss": 0.2206756680921263,
+    "L_pde": 0.0005771996417833277,
+    "L_initial": 0.13261784982458968,
+    "L_dirichlet": 9.907455865824581e-05,
+    "L_neumann": 0.08728829142912337,
+    "L_robin": 9.325263797169118e-05,
+    "grad_norm": 0.09003402669889632
+  },
+  "step_history": [
+    {
+      "step": 1,
+      "total_loss": 0.2277360058732855,
+      "L_pde": 2.141896417110943e-06,
+      "L_initial": 0.1401027344212382,
+      "L_dirichlet": 1.1543657856011456e-05,
+      "L_neumann": 0.08760588152765031,
+      "L_robin": 1.3704370123850645e-05,
+      "grad_norm": 0.10369178596874574
+    },
+    {
+      "step": 2,
+      "total_loss": 0.22575974260534992,
+      "L_pde": 2.8814809125552155e-05,
+      "L_initial": 0.13815848866107244,
+      "L_dirichlet": 2.0535815086976936e-05,
+      "L_neumann": 0.08753051463271333,
+      "L_robin": 2.1388687351616673e-05,
+      "grad_norm": 0.09760636044532611
+    },
+    {
+      "step": 3,
+      "total_loss": 0.22395133187294775,
+      "L_pde": 0.00013301639620723587,
+      "L_initial": 0.13628908887947694,
+      "L_dirichlet": 3.791698289123037e-05,
+      "L_neumann": 0.08745429203260344,
+      "L_robin": 3.701758176887045e-05,
+      "grad_norm": 0.09382335816856371
+    },
+    {
+      "step": 4,
+      "total_loss": 0.22226889382667123,
+      "L_pde": 0.00031377263441411746,
+      "L_initial": 0.13445612862936768,
+      "L_dirichlet": 6.383738703044691e-05,
+      "L_neumann": 0.08737447643583465,
+      "L_robin": 6.067874002432393e-05,
+      "grad_norm": 0.09154022367246488
+    },
+    {
+      "step": 5,
+      "total_loss": 0.2206756680921263,
+      "L_pde": 0.0005771996417833277,
+      "L_initial": 0.13261784982458968,
+      "L_dirichlet": 9.907455865824581e-05,
+      "L_neumann": 0.08728829142912337,
+      "L_robin": 9.325263797169118e-05,
+      "grad_norm": 0.09003402669889632
+    }
+  ]
+}

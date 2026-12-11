@@ -1,0 +1,30 @@
+{
+  "geometry_id": "synthetic_tet_box_demo",
+  "is_valid": true,
+  "is_watertight": true,
+  "is_manifold": true,
+  "fatal_errors": [],
+  "warnings": [
+    {
+      "severity": "WARNING",
+      "code": "ISOLATED_VERTICES",
+      "message": "Unreferenced vertices present.",
+      "count": 27
+    }
+  ],
+  "stats": {
+    "vertex_count": 125,
+    "face_count": 192,
+    "volume_cell_count": 320,
+    "duplicate_vertices": 0,
+    "isolated_vertices": 27,
+    "zero_area_faces": 0,
+    "unique_edges": 288,
+    "boundary_edges": 0,
+    "non_manifold_edges": 0,
+    "connected_components": 28,
+    "non_positive_volume_cells": 0,
+    "min_face_area": 0.03125,
+    "total_surface_area": 6.0
+  }
+}

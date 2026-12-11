@@ -1,0 +1,169 @@
+{
+  "all_surface": {
+    "geometry_id": "synthetic_twisted_blade_demo_v1",
+    "is_synthetic": true,
+    "provenance_label": "SYNTHETIC_DEMONSTRATION_GEOMETRY_NOT_REAL_CAD",
+    "units": "synthetic_meters_demo",
+    "classification": "surface",
+    "sampling_method": "area_weighted_triangle_barycentric",
+    "target_zones": "ALL_SURFACE_FACES",
+    "n_points": 400,
+    "seed": 42,
+    "coordinate_ranges": {
+      "x": [
+        -0.33513974787031503,
+        0.6458653337338124
+      ],
+      "y": [
+        0.0,
+        2.4879347298137917
+      ],
+      "z": [
+        -0.09223936181271755,
+        0.16719551823309686
+      ]
+    }
+  },
+  "leading_edge": {
+    "geometry_id": "synthetic_twisted_blade_demo_v1",
+    "is_synthetic": true,
+    "provenance_label": "SYNTHETIC_DEMONSTRATION_GEOMETRY_NOT_REAL_CAD",
+    "units": "synthetic_meters_demo",
+    "classification": "surface",
+    "sampling_method": "area_weighted_triangle_barycentric",
+    "target_zones": [
+      "leading_edge"
+    ],
+    "n_points": 200,
+    "seed": 43,
+    "coordinate_ranges": {
+      "x": [
+        -0.34247715551158797,
+        0.02004439922931673
+      ],
+      "y": [
+        0.0004475211786038951,
+        2.494207755592096
+      ],
+      "z": [
+        -0.0926661558058812,
+        0.07936677375011486
+      ]
+    }
+  },
+  "trailing_edge": {
+    "geometry_id": "synthetic_twisted_blade_demo_v1",
+    "is_synthetic": true,
+    "provenance_label": "SYNTHETIC_DEMONSTRATION_GEOMETRY_NOT_REAL_CAD",
+    "units": "synthetic_meters_demo",
+    "classification": "surface",
+    "sampling_method": "area_weighted_triangle_barycentric",
+    "target_zones": [
+      "trailing_edge"
+    ],
+    "n_points": 200,
+    "seed": 44,
+    "coordinate_ranges": {
+      "x": [
+        0.41753737761514204,
+        0.6432853528987966
+      ],
+      "y": [
+        0.009858259317435699,
+        2.484255955875815
+      ],
+      "z": [
+        0.005425402295485412,
+        0.1666001781885535
+      ]
+    }
+  },
+  "root_and_tip": {
+    "geometry_id": "synthetic_twisted_blade_demo_v1",
+    "is_synthetic": true,
+    "provenance_label": "SYNTHETIC_DEMONSTRATION_GEOMETRY_NOT_REAL_CAD",
+    "units": "synthetic_meters_demo",
+    "classification": "surface",
+    "sampling_method": "area_weighted_triangle_barycentric",
+    "target_zones": [
+      "blade_root",
+      "blade_tip"
+    ],
+    "n_points": 200,
+    "seed": 45,
+    "coordinate_ranges": {
+      "x": [
+        -0.34623239381062354,
+        0.5768897195113305
+      ],
+      "y": [
+        0.0,
+        2.5000000000000004
+      ],
+      "z": [
+        -0.074196264053016,
+        0.15225265711987343
+      ]
+    }
+  },
+  "tet_box_volume_interior": {
+    "geometry_id": "synthetic_tet_box_demo",
+    "is_synthetic": false,
+    "provenance_label": "EXTERNAL_IMPORTED_MESH",
+    "units": "UNKNOWN",
+    "classification": "volume_interior",
+    "sampling_method": "volume_weighted_tetrahedral_dirichlet_barycentric",
+    "n_points": 300,
+    "seed": 42,
+    "coordinate_ranges": {
+      "x": [
+        0.006363023018198402,
+        0.9958612107234257
+      ],
+      "y": [
+        0.009016338656484508,
+        0.9895417291103155
+      ],
+      "z": [
+        0.00016462312760911983,
+        0.9940385421629292
+      ]
+    }
+  },
+  "thermal_adapter_compatibility": {
+    "coords_xyzt_shape": [
+      400,
+      4
+    ],
+    "dtype": "torch.float64",
+    "requires_grad": true,
+    "geometry_metadata": {
+      "geometry_id": "synthetic_twisted_blade_demo_v1",
+      "is_synthetic": true,
+      "provenance_label": "SYNTHETIC_DEMONSTRATION_GEOMETRY_NOT_REAL_CAD",
+      "units": "synthetic_meters_demo",
+      "bounding_box": {
+        "min": [
+          -0.35,
+          0.0,
+          -0.0933543154247817
+        ],
+        "max": [
+          0.65,
+          2.5,
+          0.16783608369595598
+        ],
+        "extent": [
+          1.0,
+          2.5,
+          0.2611903991207377
+        ],
+        "centroid": [
+          0.15000000000000002,
+          1.25,
+          0.03724088413558714
+        ]
+      }
+    }
+  }
+}
