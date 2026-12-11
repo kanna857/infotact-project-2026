@@ -1,0 +1,74 @@
+{
+  "dataset_id": "NACA_0012_M03_AoA10_static_C0435",
+  "source": {
+    "archive_path": "C:\\Users\\padma\\Downloads\\NACA 0012_M03_AoA10.zip",
+    "archive_size_bytes": 92382264,
+    "extracted_origin": "C:\\Users\\padma\\Downloads\\NACA 0012_M03_AoA10",
+    "raw_files": {
+      "case": {
+        "path": "datasets/raw/NACA_0012_M03_AoA10_static_C0435.cas",
+        "size_bytes": 31098827,
+        "sha256": "6904FB70BB8F6B3008E1F27D446946B3EDC8AEED30A5695120A2B099BAAED163"
+      },
+      "data": {
+        "path": "datasets/raw/NACA_0012_M03_AoA10_static_C0435.dat",
+        "size_bytes": 100231100,
+        "sha256": "DB48E2C10955DE1A17F3A40C38492E8FFCFF81B77E0EBDE5E800E029186D34AD"
+      }
+    },
+    "solver_version": "fluent16.2.0 build-id: 10212",
+    "internal_case_reference": "C:\\Users\\m.aguirre.ISAE.FR\\Desktop\\Fluent AoA 10\\NACA_0012_M03_AoA10_static_C0435"
+  },
+  "physics_and_operating_conditions": {
+    "geometry": "NACA 0012",
+    "dimensions": 2,
+    "chord_m": 0.4350000023841858,
+    "mach_number": 0.3,
+    "angle_of_attack_deg": 10.0,
+    "flow_direction": [0.984807753, 0.173648178, 0.0],
+    "steady_state": true,
+    "compressible_observed": true,
+    "energy_equation_enabled": true,
+    "turbulence_model": "Spalart-Allmaras",
+    "units": "SI",
+    "operating_pressure_pa": 0.0,
+    "far_field_pressure_pa": 101325.0,
+    "far_field_temperature_k": 288.0,
+    "reference_velocity_m_s": 102.0225276220302,
+    "reference_density_kg_m3": 1.225701948054398,
+    "reference_viscosity_pa_s": 1.7894e-05,
+    "reference_gamma": 1.4
+  },
+  "mesh": {
+    "nodes": 595315,
+    "faces": 1188523,
+    "cells": 593208,
+    "cell_element_type": "quadrilateral (Fluent type 3)",
+    "domain_bounds_m": {
+      "x_min": -65.249147,
+      "x_max": 65.25,
+      "y_min": -65.25,
+      "y_max": 65.25
+    },
+    "zones": [
+      {"id": 10, "type": "fluid", "name": "fluid", "count": 593208, "entity": "cells"},
+      {"id": 11, "type": "interior", "name": "int_fluid", "count": 1184309, "entity": "faces"},
+      {"id": 12, "type": "wall", "name": "extrados", "count": 678, "entity": "faces"},
+      {"id": 13, "type": "wall", "name": "intrados", "count": 678, "entity": "faces"},
+      {"id": 14, "type": "pressure-far-field", "name": "far_field", "count": 2858, "entity": "faces"}
+    ]
+  },
+  "cell_variables": {
+    "SV_CENTROID_SLIDE": {"dim": 2, "units": "m"},
+    "SV_P": {"dim": 1, "units": "Pa", "min": 55902.163, "max": 107853.87, "mean": 100351.02},
+    "SV_U": {"dim": 1, "units": "m/s", "min": -68.517461, "max": 211.71013, "mean": 81.098741},
+    "SV_V": {"dim": 1, "units": "m/s", "min": -11.857915, "max": 265.96107, "mean": 13.862898},
+    "SV_T": {"dim": 1, "units": "K", "min": 246.97935, "max": 293.35412, "mean": 288.78162},
+    "SV_H": {"dim": 1, "units": "J/kg", "min": 248567.42, "max": 295240.38, "mean": 290638.49},
+    "SV_DENSITY": {"dim": 1, "units": "kg/m^3", "min": 0.68007218, "max": 1.2816128, "mean": 1.2103961},
+    "SV_MU_LAM": {"dim": 1, "units": "Pa*s", "min": 1.5835649e-05, "max": 1.8145461e-05, "mean": 1.7925396e-05},
+    "SV_NUT": {"dim": 1, "units": "m^2/s", "min": 1.9256047e-10, "max": 0.015142135, "mean": 0.0022402651},
+    "SV_MU_T": {"dim": 1, "units": "Pa*s", "min": 1.7304746e-27, "max": 0.018526573, "mean": 0.0027267141},
+    "SV_WALL_DIST": {"dim": 1, "units": "m", "min": 1.7762876e-10, "max": 90.055072, "mean": 5.1905953}
+  }
+}

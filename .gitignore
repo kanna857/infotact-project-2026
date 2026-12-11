@@ -1,0 +1,17 @@
+# Python bytecode & test caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Large binary CFD files and extracted CSV (>100 MB GitHub limit)
+# Preserved locally; regenerate CSV from local raw files via src/data/extract_naca0012.py
+*.cas
+*.dat
+datasets/raw/
+datasets/processed/naca0012_cell_data.csv
+
+# Future model checkpoints (not created yet)
+results/checkpoints/*.pt
+results/checkpoints/*.pth
+results/checkpoints/*.ckpt
