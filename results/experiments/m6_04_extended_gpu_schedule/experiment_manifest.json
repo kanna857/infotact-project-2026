@@ -1,0 +1,99 @@
+{
+  "schema_version": "1.0",
+  "milestone": "M6_Aerodynamic_PINN_Convergence_Improvement",
+  "experiment_id": "m6_04_extended_gpu_schedule",
+  "created_utc": "2026-12-14T15:07:16.369189+00:00",
+  "execution_status": "PREPARED_NOT_RUN_CUDA_UNAVAILABLE",
+  "training_executed": false,
+  "optimizer_steps_executed": 0,
+  "checkpoints_created": 0,
+  "test_partition_sealed": true,
+  "test_partition_accessed": false,
+  "environment": {
+    "os": "Windows-11-10.0.26300-SP0",
+    "python_version": "3.13.3",
+    "torch_version": "2.10.0+cpu",
+    "cuda_available": false,
+    "cuda_device_count": 0,
+    "csv_dataset_present": false
+  },
+  "dry_validation": {
+    "model_instantiated": true,
+    "parameter_count": 84485,
+    "optimizer_class": "Adam",
+    "scheduler_class": "CosineAnnealingLR",
+    "early_stopping_patience": 15,
+    "grad_clip_max_norm": 2.0,
+    "seed_deterministic": true
+  },
+  "preserved_checkpoint_hashes_sha256": {
+    "results/experiments/m2_thermal_smoke/thermal_smoke_checkpoint.pt": {
+      "size_bytes": 108913,
+      "sha256": "DA8AF723376BA37E87260D60CB3643763C3F11F1FB746ACC986DFBBEB16CC166"
+    },
+    "results/experiments/task17_pilot_m03_aoa10_20261211T054209Z_34ef94f5/checkpoints/best_val_model.pt": {
+      "size_bytes": 2045617,
+      "sha256": "DCC41C9A66FF92CBC31ADA854852119B1EC9F9C45439A42D7E4338B4E28373FF"
+    },
+    "results/experiments/task17_pilot_m03_aoa10_20261211T054209Z_34ef94f5/checkpoints/final_pilot_model.pt": {
+      "size_bytes": 2045806,
+      "sha256": "F0AEE8E9BF4C16AE8F787713593235424D4F3F310ADCC05BBEE1BA85299F46E2"
+    },
+    "results/experiments/task17_pilot_m03_aoa10_20261211T054209Z_34ef94f5/checkpoints/initial_model.pt": {
+      "size_bytes": 682612,
+      "sha256": "7E83D47DFB3DBAA9867383ACBF5FE814BF8135691237DAF3D25320993762D7F5"
+    },
+    "results/experiments/task19_training_improvement/checkpoints/exp_19A_baseline_repro/best_val_model.pt": {
+      "size_bytes": 682633,
+      "sha256": "8E690477E7C2AFB0B09754F4F0BEB6D82BE0AF2EE0A5AC47944116C143502AA5"
+    },
+    "results/experiments/task19_training_improvement/checkpoints/exp_19A_baseline_repro/final_model.pt": {
+      "size_bytes": 2045812,
+      "sha256": "7011043DBF4AFE62C6E7DEDFC3674C5A335D9BDB493B7A1AA78F841AB73195B1"
+    },
+    "results/experiments/task19_training_improvement/checkpoints/exp_19B_data_weight_w05/best_val_model.pt": {
+      "size_bytes": 682633,
+      "sha256": "51537FCB5F037B9A65EFF94367FD74540C5B4056DC478106758CC899AD573338"
+    },
+    "results/experiments/task19_training_improvement/checkpoints/exp_19B_data_weight_w05/final_model.pt": {
+      "size_bytes": 2045812,
+      "sha256": "CD0D3942F9046DE3BC5CD30FE12F70397F0780C6559F9BBE475385B4D28DBBE9"
+    },
+    "results/experiments/task19_training_improvement/checkpoints/exp_19B_data_weight_w10/best_val_model.pt": {
+      "size_bytes": 2045489,
+      "sha256": "03CFCB4E18DB59C64F394D3E3E9DA9D31D5E7365E90050383EA2B751DB726EB2"
+    },
+    "results/experiments/task19_training_improvement/checkpoints/exp_19B_data_weight_w10/final_model.pt": {
+      "size_bytes": 2045812,
+      "sha256": "EA7EE4B20C5DEBC2A4710709CDBE05B776B33D3F11164B07A6803EB1EC24D3B9"
+    },
+    "results/experiments/task19_training_improvement/checkpoints/exp_19B_data_weight_w20/best_val_model.pt": {
+      "size_bytes": 2045489,
+      "sha256": "CA4CC5479132673D8EEE02DB1E6147FEE641C1091DE20193E5D6C2C1CF5BE2D7"
+    },
+    "results/experiments/task19_training_improvement/checkpoints/exp_19B_data_weight_w20/final_model.pt": {
+      "size_bytes": 2045812,
+      "sha256": "296ED0985472D9AADA717502EED3101A418C93C3616511431964E4C032C4E050"
+    },
+    "results/experiments/task19_training_improvement/checkpoints/exp_19C_multi_region_sampling/best_val_model.pt": {
+      "size_bytes": 682633,
+      "sha256": "EADB54B43B912028F02FD10C1751B8E33B3BC079C3B8906988EB23E997E96D50"
+    },
+    "results/experiments/task19_training_improvement/checkpoints/exp_19C_multi_region_sampling/final_model.pt": {
+      "size_bytes": 2045812,
+      "sha256": "5A62145CCD054A0CE9156C9B81A5C97753584BABFF5FF8D4F62E13EC1970126E"
+    },
+    "results/experiments/task19_training_improvement/checkpoints/exp_19C_w20_multi_region/best_val_model.pt": {
+      "size_bytes": 2045489,
+      "sha256": "EF12C3EC7D4880DB5FA4B548EF429234B5A869EC5F76B9BBD9792AB1F7656499"
+    },
+    "results/experiments/task19_training_improvement/checkpoints/exp_19D_combined_balanced/best_val_model.pt": {
+      "size_bytes": 682633,
+      "sha256": "1D09797D26E526BE47DC0878EF7A8003425048A0E3DC24A85DA382386DDF5974"
+    },
+    "results/experiments/task19_training_improvement/checkpoints/exp_19D_combined_balanced/final_model.pt": {
+      "size_bytes": 2045812,
+      "sha256": "C7E692824A5E6BD4DC6756CEB871434B91DA66C7C0AB3BA0E978CC8FD0D00416"
+    }
+  }
+}

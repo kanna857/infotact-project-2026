@@ -1,0 +1,60 @@
+{
+  "experiment_id": "m6_04_extended_gpu_schedule",
+  "stage_label": "M6-04 Extended GPU Convergence Schedule",
+  "single_change_from_prev": "Scale training budget on CUDA GPU (50 epochs x 40 steps/epoch, 1024 collocation, 2048 data batch)",
+  "data_weight": 2.0,
+  "sampling_strategy": "multi_region",
+  "region_fractions": {
+    "general_flow": 0.2,
+    "near_wall": 0.25,
+    "leading_edge": 0.2,
+    "trailing_edge": 0.15,
+    "wake": 0.2
+  },
+  "min_wall_dist_nd": 0.0005,
+  "use_train_field_scaling": true,
+  "pde_weights": {
+    "continuity": 1.0,
+    "momentum_x": 1.0,
+    "momentum_y": 1.0,
+    "energy": 1.0
+  },
+  "bc_weights": {
+    "wall_bc": 0.5,
+    "inflow_bc": 1.0,
+    "outflow_bc": 1.0
+  },
+  "epochs": 50,
+  "steps_per_epoch": 40,
+  "collocation_batch_size": 1024,
+  "train_data_batch_size": 2048,
+  "scheduler_name": "cosine_annealing",
+  "initial_lr": 0.0005,
+  "min_lr": 1e-05,
+  "scheduler_patience": 5,
+  "early_stopping_patience": 15,
+  "max_grad_norm": 2.0,
+  "seed": 42,
+  "require_cuda": true,
+  "reference_checkpoint": null,
+  "model": {
+    "hidden_width": 128,
+    "hidden_depth": 6,
+    "activation": "silu",
+    "coord_far_scale": 150.0,
+    "t_min_nd": 0.1,
+    "p_min_nd": 0.1,
+    "wall_damping_d0_nd": 0.01,
+    "dtype": "torch.float64",
+    "output_init_gain": 0.1,
+    "total_parameters": 84485
+  },
+  "enable_sa_transport": false,
+  "sa_transport_status": "PROVISIONAL_INCONCLUSIVE_DISABLED",
+  "energy_formulation_status": "PROVISIONAL_ENERGY_FORMULATION",
+  "allowed_splits": [
+    "train",
+    "val"
+  ],
+  "test_partition_sealed": true
+}
