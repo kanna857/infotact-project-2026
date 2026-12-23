@@ -1,0 +1,16 @@
+[2026-12-22T15:01:25Z] Starting AeroTwin CFD dataset extraction from C:\Users\dhanu\Downloads\NACA 0012_M03_AoA10.zip
+[2026-12-22T15:01:28Z] Verified CAS (31,098,827 B, SHA-256=6904FB70BB8F6B3008E1F27D446946B3EDC8AEED30A5695120A2B099BAAED163)
+[2026-12-22T15:01:28Z] Verified DAT (100,231,100 B, SHA-256=DB48E2C10955DE1A17F3A40C38492E8FFCFF81B77E0EBDE5E800E029186D34AD)
+[2026-12-22T15:01:29Z] Extracted 593,208 cell records across 10 SI variables from Fluent zone 10
+[2026-12-22T15:02:31Z] Wrote naca0012_cell_data.csv (118,683,398 B) and naca0012_cell_data.parquet (49,974,483 B)
+[2026-12-22T15:03:30Z] Wrote PINN training dataset (593,208 rows x 15 cols): naca0012_pinn_training_data.csv (177,433,400 B), naca0012_pinn_training_data.parquet (75,066,812 B)
+[2026-12-22T15:03:31Z] Quality & physical checks: R_eff=287.0379 J/(kg*K), reversed_u_cells=9954, local_mach_max=0.9696
+[2026-12-22T15:03:51Z] Built ROI triangulation: 372,070 cells, 735,940 triangles
+[2026-12-22T15:04:07Z] Generated visualization: 01_pressure_contour.png (183,226 B)
+[2026-12-22T15:04:28Z] Generated visualization: 02_horizontal_velocity_u_contour.png (189,918 B)
+[2026-12-22T15:04:47Z] Generated visualization: 03_vertical_velocity_v_contour.png (184,784 B)
+[2026-12-22T15:05:01Z] Generated visualization: 04_temperature_contour.png (190,517 B)
+[2026-12-22T15:05:13Z] Generated visualization: 05_density_contour.png (173,877 B)
+[2026-12-22T15:05:26Z] Generated visualization: 06_turbulent_viscosity_contour.png (162,772 B)
+[2026-12-22T15:06:01Z] Generated visualization: 07_airfoil_geometry_visualization.png (4,621,336 B)
+[2026-12-22T15:06:02Z] Completed dataset generation and reports in 277.41 s; writing checksums.

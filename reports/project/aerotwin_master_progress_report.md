@@ -1,9 +1,9 @@
 # AeroTwin — Master Progress Report & Milestone Audit
 
-**Project:** AeroTwin — Hybrid Physics-Informed Neural Network & Digital Twin Platform  
-**Organization:** Infotact Solutions  
-**Report Path:** `reports/project/aerotwin_master_progress_report.md`  
-**Audit Date:** 2026-12-14  
+**Project:** AeroTwin — Hybrid Physics-Informed Neural Network & Digital Twin Platform
+**Organization:** Infotact Solutions
+**Report Path:** `reports/project/aerotwin_master_progress_report.md`
+**Audit Date:** 2026-12-14
 **Safeguards Observed:** Read-only repository audit; zero source-code edits, zero model retraining, zero checkpoint/dataset modifications, zero access to the sealed Task 18 `test` partition (`50,905` cells).
 
 ---

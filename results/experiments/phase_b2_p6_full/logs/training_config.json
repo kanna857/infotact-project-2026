@@ -1,0 +1,51 @@
+{
+  "timestamp_utc": "2026-12-23T06:19:19.389273+00:00",
+  "model": "Full Phase B.2 P6_low_freq_fourier (freqs 0.5, 1.0, algebraic EOS, Huber PDE)",
+  "not_full_sa_pinn": true,
+  "omitted_physics": [
+    "SA nu_tilde transport (frozen Train-only mu_t* surrogate)",
+    "Spalart-Shur curvature correction f_r1",
+    "TKE k isotropic stress"
+  ],
+  "seed": 42,
+  "params": 84484,
+  "freqs": [
+    0.5,
+    1.0
+  ],
+  "data_weights": [
+    1.0,
+    1.0,
+    1.5,
+    3.0,
+    0.5
+  ],
+  "w_wall_ns": 1.0,
+  "w_wall_ad": 0.01,
+  "w_ff": 0.25,
+  "huber_beta": 0.5,
+  "curriculum": {
+    "warm_end": 20,
+    "rans_1e-5_end": 35,
+    "rans_5e-4_end": 55,
+    "total_epochs": 80
+  },
+  "epochs_run": 57,
+  "best_epoch": 32,
+  "early_stopped": true,
+  "stop_reason": "Validation early stopping: no improvement for 18 epochs (best ep=32)",
+  "runtime_s": 1607.99,
+  "software": {
+    "python": "3.13.3 (tags/v3.13.3:6280bb5, Apr  8 2025, 14:47:33) [MSC v.1943 64 bit (AMD64)]",
+    "torch": "2.10.0+cpu",
+    "numpy": "2.4.2",
+    "pandas": "3.0.1",
+    "sklearn": "1.9.0"
+  },
+  "hardware": {
+    "device": "cpu",
+    "cuda_available": false,
+    "cpu_count": 4,
+    "os": "Windows-11-10.0.26300-SP0"
+  }
+}

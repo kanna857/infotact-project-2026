@@ -1,8 +1,8 @@
 # AeroTwin M4 — Advanced 3D Rotation and Interaction Controls Report
 
-**Project:** AeroTwin — Unified Aerodynamic and Thermal Digital Twin Platform  
-**Organization:** Infotact Solutions  
-**Date:** 2026-12-11  
+**Project:** AeroTwin — Unified Aerodynamic and Thermal Digital Twin Platform
+**Organization:** Infotact Solutions
+**Date:** 2026-12-11
 
 ---
 

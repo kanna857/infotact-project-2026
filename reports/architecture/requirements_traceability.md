@@ -1,8 +1,8 @@
 # AeroTwin — Official Roadmap & Unified Platform Requirements Traceability Matrix
 
-**Document Type:** Architecture & Milestone Traceability Audit  
-**Parent Architecture:** [aerotwin_unified_architecture.md](aerotwin_unified_architecture.md)  
-**Master Progress Report:** [../project/aerotwin_master_progress_report.md](../project/aerotwin_master_progress_report.md)  
+**Document Type:** Architecture & Milestone Traceability Audit
+**Parent Architecture:** [aerotwin_unified_architecture.md](aerotwin_unified_architecture.md)
+**Master Progress Report:** [../project/aerotwin_master_progress_report.md](../project/aerotwin_master_progress_report.md)
 **Scope Rule:** Evidence-based mapping distinguishing verified implementations from synthetic demonstrations, unestablished pilots, and pending physical work (`NO TRAINING`, `NO TEST-SET ACCESS`, `NO UNVERIFIED CLAIMS`).
 
 ---

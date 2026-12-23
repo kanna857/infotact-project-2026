@@ -1,6 +1,6 @@
 # AeroTwin – CFD Numerical Data Extraction Report
 
-**Extraction Date:** 2026-12-10  
+**Extraction Date:** 2026-12-10
 **Source Files (Read-Only, Unmodified):**
 - `datasets/raw/NACA_0012_M03_AoA10_static_C0435.cas` (`31,098,827` bytes, SHA-256 `6904FB70BB8F6B3008E1F27D446946B3EDC8AEED30A5695120A2B099BAAED163`)
 - `datasets/raw/NACA_0012_M03_AoA10_static_C0435.dat` (`100,231,100` bytes, SHA-256 `DB48E2C10955DE1A17F3A40C38492E8FFCFF81B77E0EBDE5E800E029186D34AD`)
@@ -61,6 +61,7 @@
 ## 4. First Five and Last Five Rows (Verified from Reloaded CSV)
 
 ### First 5 Rows (Far-Field Cells)
+
 | `x` [m] | `y` [m] | `p` [Pa] | `u` [m/s] | `v` [m/s] | `T` [K] | `rho` [kg/m³] | `mu_lam` [Pa·s] | `nut` [m²/s] | `mu_t` [Pa·s] |
 |---|---|---|---|---|---|---|---|---|---|
 | `65.170408` | `-61.425301` | `101332.76` | `100.49170` | `17.695552` | `288.00648` | `1.225768` | `1.788839e-05` | `0.00047905` | `0.00058132` |
@@ -70,6 +71,7 @@
 | `64.928690` | `-53.994787` | `101333.17` | `100.49215` | `17.693400` | `288.00658` | `1.225773` | `1.788840e-05` | `0.00047904` | `0.00058131` |
 
 ### Last 5 Rows (Near-Wall Leading-Edge Cells)
+
 | `x` [m] | `y` [m] | `p` [Pa] | `u` [m/s] | `v` [m/s] | `T` [K] | `rho` [kg/m³] | `mu_lam` [Pa·s] | `nut` [m²/s] | `mu_t` [Pa·s] |
 |---|---|---|---|---|---|---|---|---|---|
 | `4.51254e-06` | `1.06208e-04` | `77818.25` | `0.003755` | `0.086769` | `289.52747` | `0.936381` | `1.796174e-05` | `5.0226e-08` | `2.3589e-18` |

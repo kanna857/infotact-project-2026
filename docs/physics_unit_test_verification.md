@@ -1,8 +1,8 @@
 # AeroTwin — Verification Task 7: Physics Residual Unit-Test Framework
 
-**Project Root:** `INFOTECH`  
-**Verification Date:** December 10, 2026  
-**Framework:** PyTorch `2.13.0+cpu` + `pytest 9.1.1` (Python `3.14.0`)  
+**Project Root:** `INFOTECH`
+**Verification Date:** December 10, 2026
+**Framework:** PyTorch `2.13.0+cpu` + `pytest 9.1.1` (Python `3.14.0`)
 **Scope:** Modular implementation and deterministic automated unit verification of verified AeroTwin physics operators. **Note:** Passing software unit tests verifies mathematical and autograd operator correctness on controlled inputs; it does **not** constitute physical CFD validation or solve unresolved Fluent turbulence-transport questions, and no PINN training or MMS verification (Task 8) was started.
 
 ---

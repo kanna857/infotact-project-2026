@@ -1,15 +1,15 @@
 # AeroTwin — Task 13: Integrated Physics Residual Validation
 
-**Project Root:** `INFOTECH`  
-**Validation Date:** December 10, 2026  
-**Framework:** PyTorch `2.13.0+cpu`, SymPy `1.14.0`, SciPy `1.17.1`, `pytest 9.1.1`  
+**Project Root:** `INFOTECH`
+**Validation Date:** December 10, 2026
+**Framework:** PyTorch `2.13.0+cpu`, SymPy `1.14.0`, SciPy `1.17.1`, `pytest 9.1.1`
 
-> **Strict Scope & Restrictions:**  
-> - **No neural-network architecture was created** (`src/models/` empty).  
-> - **No PINN training or optimization was performed** (`src/training/`, `results/checkpoints/` empty).  
-> - **No CFD simulations were run.**  
-> - **`float64` preserved as numerical reference** (`float32` evaluated strictly as comparison).  
-> - **Full Spalart–Allmaras transport PDE stays disabled (`PROVISIONAL_INCONCLUSIVE`).**  
+> **Strict Scope & Restrictions:**
+> - **No neural-network architecture was created** (`src/models/` empty).
+> - **No PINN training or optimization was performed** (`src/training/`, `results/checkpoints/` empty).
+> - **No CFD simulations were run.**
+> - **`float64` preserved as numerical reference** (`float32` evaluated strictly as comparison).
+> - **Full Spalart–Allmaras transport PDE stays disabled (`PROVISIONAL_INCONCLUSIVE`).**
 > - **Smooth CFD patch-AD residuals do NOT imply exact Fluent solver equivalence.**
 
 ---
@@ -30,6 +30,7 @@ Implemented and executed in [`tests/test_integrated_physics_residuals.py`](../te
 ## 2. Analytical Operator Validation Results (`float64` vs. `float32`)
 
 ### 2.1 `float64` Reference Accuracy vs. Independent SymPy Oracle
+
 | Integrated Output | `rel_l2` vs. SymPy Oracle (`float64`) | Gradient Check (`coords.grad`) |
 |---|---:|---|
 | `r_cont_nd` (Continuity) | **`1.617e-16`** | Finite, `0` NaN/Inf |
@@ -40,6 +41,7 @@ Implemented and executed in [`tests/test_integrated_physics_residuals.py`](../te
 | `H_si` (Total Enthalpy) | **`1.388e-15`** | — |
 
 ### 2.2 `float32` vs. `float64` Numerical Difference (Integrated MMS Batch)
+
 | Integrated Output | `MAE` (`f32` vs `f64`) | `RMSE` (`f32` vs `f64`) | `rel_l2` (`f32` vs `f64`) |
 |---|---:|---:|---:|
 | `r_cont_nd` | `8.487e-09` | `1.122e-08` | `1.185e-07` |
@@ -53,6 +55,7 @@ Implemented and executed in [`tests/test_integrated_physics_residuals.py`](../te
 ## 3. Real CFD Sample Results by Partition (`train`, `val`, `test`)
 
 ### 3.1 Direct Algebraic Physics Closure Residuals (`n = 1,024` per Split, `float64`)
+
 | Partition (`n`) | Ideal Gas EOS `rel_l2` ($p - \rho RT$) | Sutherland `rel_l2` ($\mu_{\text{Suth}} - \mu_{\text{lam}}$) | SA Closure `rel_l2` ($\mu_{t,\text{SA}} - \mu_t$) | `NaN` / `Inf` |
 |---|---:|---:|---:|---|
 | **`train`** (`1,024`) | `1.593e-16` | `6.679e-08` | `8.280e-15` | `0` / `0` |
@@ -62,6 +65,7 @@ Implemented and executed in [`tests/test_integrated_physics_residuals.py`](../te
 *(Across all `39,290` `val` cells tested in `test_sa_algebraic_closure_runs_while_transport_remains_blocked`, `sa_eddy_viscosity` matched CSV `mu_t` within `max_abs_err = 1.488e-16 Pa·s` and `max_rel_err = 2.516e-12`, reflecting 16-digit ASCII decimal rounding in `naca0012_cell_data.csv`.)*
 
 ### 3.2 Smooth-Interior Local Quadratic Patch AD Residuals (`n = 128`, `wall_dist > 1 mm`)
+
 | Partition | Residual / Metric | Median Abs | `MAE` | `RMSE` | `NaN` / `Inf` | Coord Grad Stats (`L2 norm`) |
 |---|---|---:|---:|---:|---|---|
 | **`train`** | `r_cont_nd` | `5.606e-04` | `1.678e+01` | `1.844e+02` | `0` / `0` | `median = 1.443e-04`, `max = 1.579e+14` |

@@ -1,0 +1,49 @@
+{
+  "dataset_name": "NACA_0012_M03_AoA10_static_C0435",
+  "geometry": "NACA 0012",
+  "chord_m": 0.435,
+  "dimensions": 2,
+  "mach_number": 0.3,
+  "angle_of_attack_deg": 10.0,
+  "flow_regime": "Steady compressible RANS",
+  "turbulence_model": "Spalart-Allmaras",
+  "solver": "ANSYS Fluent 16.2",
+  "solver_header_version": "fluent16.2.0  build-id: 10212",
+  "machine_config": "60 0 0 1 2 4 4 4 8 8 8 4",
+  "nodes_count": 595315,
+  "cells_count": 593208,
+  "units": "SI",
+  "pinn_nondimensional_constants": {
+    "c_ref_m": 0.435,
+    "U_ref_ms": 102.0225,
+    "p_ref_pa": 101325.0,
+    "rho_ref_kgm3": 1.2257,
+    "q_ref_pa": 6378.904691755311
+  },
+  "face_zones": [
+    {
+      "zone_id": 11,
+      "zone_type": "interior",
+      "zone_name": "int_fluid",
+      "face_count": 1184309
+    },
+    {
+      "zone_id": 12,
+      "zone_type": "wall",
+      "zone_name": "extrados",
+      "face_count": 678
+    },
+    {
+      "zone_id": 13,
+      "zone_type": "wall",
+      "zone_name": "intrados",
+      "face_count": 678
+    },
+    {
+      "zone_id": 14,
+      "zone_type": "pressure-far-field",
+      "zone_name": "far_field",
+      "face_count": 2858
+    }
+  ]
+}

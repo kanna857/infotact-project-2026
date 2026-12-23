@@ -1,6 +1,6 @@
 # AeroTwin M5 — Fluid–Solid Interface Formulation & Sign Convention
 
-**Module:** `src/coupling/`  
+**Module:** `src/coupling/`
 **Scope:** Mathematical formulation and software contracts for fluid–solid interface $\Gamma$ temperature continuity, conductive/turbulent heat-flux continuity, and non-adiabatic fluid-wall boundary conditions. Verified on SymPy `float64` manufactured solutions; physical turbine CHT validation remains pending external geometry, alloy, and CFD/CHT datasets.
 
 ---

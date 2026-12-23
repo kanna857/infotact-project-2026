@@ -2,10 +2,10 @@
 
 ## 1. Project Overview
 
-**Project Name:** AeroTwin  
-**Project Domain:** Scientific Machine Learning, Artificial Intelligence, Computational Fluid Dynamics and Digital Twins  
-**Primary Technologies:** Python, PyTorch, PINNs, FastAPI, React, TypeScript, Three.js  
-**Development Environment:** Google Antigravity IDE  
+**Project Name:** AeroTwin
+**Project Domain:** Scientific Machine Learning, Artificial Intelligence, Computational Fluid Dynamics and Digital Twins
+**Primary Technologies:** Python, PyTorch, PINNs, FastAPI, React, TypeScript, Three.js
+**Development Environment:** Google Antigravity IDE
 **Project Type:** Research-oriented industrial digital twin platform
 
 AeroTwin is a research-oriented digital twin platform designed to combine physics-informed neural networks, computational fluid dynamics, thermal simulation and interactive 3D visualization.

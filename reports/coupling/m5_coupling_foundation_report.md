@@ -1,8 +1,8 @@
 # AeroTwin M5 — Aero-Thermal Coupling Foundation Report
 
-**Project:** AeroTwin — Unified Aerodynamic and Thermal Digital Twin Platform  
-**Status:** **FOUNDATION VERIFIED — PHYSICAL TURBINE CHT PENDING** *(Mathematical interface equations, normal-orientation checks, non-adiabatic fluid-wall operators, and differentiable loss assembly implemented under `src/coupling/` and verified against SymPy `float64` MMS oracles; zero fake coupled simulation or real turbine CHT validation claimed.)*  
-**Active Workspace:** `c:\Users\dhanu\Downloads\infotact-project-2026-main\infotact-project-2026-main` *(requested path `C:\Users\padma\OneDrive\Desktop\INFOTECH` absent on this host)*  
+**Project:** AeroTwin — Unified Aerodynamic and Thermal Digital Twin Platform
+**Status:** **FOUNDATION VERIFIED — PHYSICAL TURBINE CHT PENDING** *(Mathematical interface equations, normal-orientation checks, non-adiabatic fluid-wall operators, and differentiable loss assembly implemented under `src/coupling/` and verified against SymPy `float64` MMS oracles; zero fake coupled simulation or real turbine CHT validation claimed.)*
+**Active Workspace:** `c:\Users\dhanu\Downloads\infotact-project-2026-main\infotact-project-2026-main` *(requested path `C:\Users\padma\OneDrive\Desktop\INFOTECH` absent on this host)*
 **Execution Date:** `2026-12-14` (`Python 3.13.3`, `torch==2.10.0+cpu`, `CUDA: False`)
 
 ---

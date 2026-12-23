@@ -1,10 +1,10 @@
 # AeroTwin — Task 16: Stage 1 Training Infrastructure and Experiment Management Verification
 
-**Status:** INFRASTRUCTURE VERIFIED (DRY-RUN ONLY — NO TRAINING EXECUTED)  
-**Project Root:** `INFOTECH`  
+**Status:** INFRASTRUCTURE VERIFIED (DRY-RUN ONLY — NO TRAINING EXECUTED)
+**Project Root:** `INFOTECH`
 **Operating Condition Scope:** NACA 0012 (`c = 0.435 m`, `M = 0.3`, `AoA = 10°`, steady compressible RANS, CPU-first `float64` reference)
 
-> **Important Scope & Prompt Note:**  
+> **Important Scope & Prompt Note:**
 > No model training was performed. `optimizer.step()` was never called, zero training epochs ran, and `results/checkpoints/` remains strictly empty. Section 6 ("Dry-run tests only") of the Task 16 prompt truncated after `- Data loading`; dry-run verification coverage was systematically derived from every requirement specified in Sections 1–5 of the prompt.
 
 ---
@@ -25,28 +25,28 @@
 
 ## 2. Implemented Modules (`src/training/`)
 
-1. **[config.py](file:///C:/Users/padma/OneDrive/Desktop/INFOTECH/src/training/config.py)**  
+1. **[config.py](file:///C:/Users/padma/OneDrive/Desktop/INFOTECH/src/training/config.py)**
    - `SeedConfig` & `set_reproducible_seeds`: deterministic seeding across Python `random`, NumPy, and CPU PyTorch (`torch.use_deterministic_algorithms(..., warn_only=True)`).
    - `SchedulerConfig` & `build_optimizer_and_scheduler_config_only`: configures `Adam` with `ReduceLROnPlateau`, `CosineAnnealingLR`, `StepLR`, or `None` without calling `.step()`.
    - `EarlyStoppingConfig` & `EarlyStoppingMonitor`: validation-metric patience tracker with non-finite value rejection.
    - `GradClipConfig`, `CollocationSamplingConfig`, `BatchSamplingConfig`, `TrailingEdgeDiagnosticConfig`, and `Stage1TrainingConfig` (enforcing `device="cpu"`, `reference_dtype="float64"`, `max_planned_epochs=0`, and blocked `enable_sa_transport`).
 
-2. **[samplers.py](file:///C:/Users/padma/OneDrive/Desktop/INFOTECH/src/training/samplers.py)**  
+2. **[samplers.py](file:///C:/Users/padma/OneDrive/Desktop/INFOTECH/src/training/samplers.py)**
    - `IsolatedSplitDataProvider`: enforces zero cell-ID overlap across `train` (`491,506`), `val` (`39,290`), `test` (`50,905`), and `2`-hop `buffer` (`11,507`) partitions. Handles empty sub-splits cleanly (e.g., `val` `wall_intrados = 0` faces combines with `50` `wall_extrados` faces into `wall_total = 50`).
    - `CollocationSampler` & `points_inside_closed_segments`: stratified nondimensional collocation sampling (`50%` boundary layer, `30%` wake, `20%` far field) using ray-casting exclusion against the exact 1,356 Fluent wall segments plus `compute_exact_wall_distance_float64`.
 
-3. **[safeguards.py](file:///C:/Users/padma/OneDrive/Desktop/INFOTECH/src/training/safeguards.py)**  
+3. **[safeguards.py](file:///C:/Users/padma/OneDrive/Desktop/INFOTECH/src/training/safeguards.py)**
    - `check_losses_finite`: raises `FloatingPointError` on `NaN` or `Inf` loss terms.
    - `inspect_gradients`: inspects per-parameter gradient norms and `NaN`/`Inf` status, optionally running dry-run `clip_grad_norm_` without modifying model weights.
    - `verify_outflow_nan_masking`: verifies extrapolated `far_field_outflow` targets retain real `NaN` masks (`target_p` is prescribed, while `target_u`, `target_v`, `target_T`, `target_nut` are `NaN`), masked loss remains finite, and coordinate autograd derivatives remain finite.
    - `evaluate_trailing_edge_wake_diagnostic`: separately monitors residuals in `x/c in [0.98, 1.15]`, `|y/c| <= 0.025` with `samples_discarded = False`.
    - `compare_float64_vs_float32_losses`: compares `float64` reference PDE losses against a `float32` model clone on identical coordinates.
 
-4. **[experiment_tracking.py](file:///C:/Users/padma/OneDrive/Desktop/INFOTECH/src/training/experiment_tracking.py)**  
+4. **[experiment_tracking.py](file:///C:/Users/padma/OneDrive/Desktop/INFOTECH/src/training/experiment_tracking.py)**
    - `build_experiment_manifest`: records schema metadata, `training_executed=False`, `optimizer_step_called=False`, `checkpoints_saved=False`, OS/Python/PyTorch/NumPy versions, `cuda_available=False`, `Stage1PINNConfig` + parameter counts, source dataset SHA-256 hashes, Tier 1 `labels_sha256` + partition counts, `BASELINE_NACA0012` constants, loss weights, and a canonical `manifest_sha256`.
    - `ExperimentTracker`: creates collision-safe run directories (`experiment_manifest.json` written with mode `"x"`, `metrics.jsonl` appended without modifying prior records).
 
-5. **[dry_run.py](file:///C:/Users/padma/OneDrive/Desktop/INFOTECH/src/training/dry_run.py)** & **[__init__.py](file:///C:/Users/padma/OneDrive/Desktop/INFOTECH/src/training/__init__.py)**  
+5. **[dry_run.py](file:///C:/Users/padma/OneDrive/Desktop/INFOTECH/src/training/dry_run.py)** & **[__init__.py](file:///C:/Users/padma/OneDrive/Desktop/INFOTECH/src/training/__init__.py)**
    - `run_training_infrastructure_dry_run` & `compute_pointwise_nondim_pde_residuals`: executes single-batch forward, all 8 loss terms, backward gradient norm inspection, isolated validation evaluation, `NaN` masking verification, wake-seam diagnostics, and precision comparison with bit-identical pre/post parameter verification.
 
 ---
@@ -91,7 +91,7 @@ Executed against `build_baseline_pipeline()` (`collocation_points_override=512`,
 
 ## 4. Dry-Run Test Suite Execution
 
-**Command:**  
+**Command:**
 ```powershell
 C:\Python314\python.exe -m pytest tests/training -v -s
 ```

@@ -1,8 +1,8 @@
 # AeroTwin M4 — Interactive 3D Digital Twin Dashboard Architecture
 
-**Project:** AeroTwin — Unified Aerodynamic and Thermal Digital Twin Platform  
-**Organization:** Infotact Solutions  
-**Milestone:** M4 — Interactive 3D Digital Twin Dashboard  
+**Project:** AeroTwin — Unified Aerodynamic and Thermal Digital Twin Platform
+**Organization:** Infotact Solutions
+**Milestone:** M4 — Interactive 3D Digital Twin Dashboard
 
 ---
 

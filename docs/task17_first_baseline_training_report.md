@@ -1,8 +1,8 @@
 # AeroTwin — Task 17: First Controlled Stage 1 PINN Training Experiment Report
 
-**Experiment ID:** `task17_pilot_m03_aoa10_20261211T054209Z_34ef94f5`  
-**Verdict:** **PASS** *(Controlled 5-epoch optimization pilot completed cleanly with monotonic total/validation loss reduction, finite gradients/parameters, zero test-partition access, and preserved source checksums; no aerodynamic accuracy or multi-condition generalization is claimed from this short pilot.)*  
-**Project Root:** `INFOTECH`  
+**Experiment ID:** `task17_pilot_m03_aoa10_20261211T054209Z_34ef94f5`
+**Verdict:** **PASS** *(Controlled 5-epoch optimization pilot completed cleanly with monotonic total/validation loss reduction, finite gradients/parameters, zero test-partition access, and preserved source checksums; no aerodynamic accuracy or multi-condition generalization is claimed from this short pilot.)*
+**Project Root:** `INFOTECH`
 **Execution Mode:** CPU (`torch==2.13.0+cpu`, CUDA unavailable), `float64` initial reference precision, Tier 1 `train` + `val` partitions only (`test` strictly untouched)
 
 ---

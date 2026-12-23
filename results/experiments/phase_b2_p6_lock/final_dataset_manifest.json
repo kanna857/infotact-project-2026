@@ -1,0 +1,208 @@
+{
+  "locked_at_utc": "2026-12-23T06:36:38.469645+00:00",
+  "status": "DATASET_VERIFIED_AND_LOCKED",
+  "phase_b2_training_status": "BLOCKED_MISSING_CODE_PARTITION_CHECKPOINTS_AND_GPU",
+  "zip_archive": {
+    "path": "c:\\Users\\dhanu\\Downloads\\infotact-project-2026-main\\infotact-project-2026-main\\AeroTwin_Complete_Dataset.zip",
+    "size_bytes": 344720206,
+    "sha256": "5734ECE697FA79A560ABA43FD2E2D7BA2F1C511281364105A4349A3136155968",
+    "entry_count": 23,
+    "crc_testzip_result": "PASS (None)",
+    "entries": [
+      {
+        "filename": "AeroTwin_Complete_Dataset/datasets/processed/naca0012_cell_data.csv",
+        "size_bytes": 118683398,
+        "compress_size": 52612913
+      },
+      {
+        "filename": "AeroTwin_Complete_Dataset/datasets/processed/naca0012_cell_data.parquet",
+        "size_bytes": 49974483,
+        "compress_size": 44431482
+      },
+      {
+        "filename": "AeroTwin_Complete_Dataset/datasets/processed/naca0012_pinn_training_data.csv",
+        "size_bytes": 177433400,
+        "compress_size": 80090180
+      },
+      {
+        "filename": "AeroTwin_Complete_Dataset/datasets/processed/naca0012_pinn_training_data.parquet",
+        "size_bytes": 75066812,
+        "compress_size": 67987721
+      },
+      {
+        "filename": "AeroTwin_Complete_Dataset/datasets/raw/NACA_0012_M03_AoA10_static_C0435.cas",
+        "size_bytes": 31098827,
+        "compress_size": 16143994
+      },
+      {
+        "filename": "AeroTwin_Complete_Dataset/datasets/raw/NACA_0012_M03_AoA10_static_C0435.dat",
+        "size_bytes": 100231100,
+        "compress_size": 77847820
+      },
+      {
+        "filename": "AeroTwin_Complete_Dataset/metadata/extraction_environment.json",
+        "size_bytes": 594,
+        "compress_size": 396
+      },
+      {
+        "filename": "AeroTwin_Complete_Dataset/metadata/sha256_checksums.json",
+        "size_bytes": 3859,
+        "compress_size": 1525
+      },
+      {
+        "filename": "AeroTwin_Complete_Dataset/metadata/SHA256SUMS.txt",
+        "size_bytes": 2288,
+        "compress_size": 1203
+      },
+      {
+        "filename": "AeroTwin_Complete_Dataset/metadata/simulation_configuration.json",
+        "size_bytes": 1207,
+        "compress_size": 512
+      },
+      {
+        "filename": "AeroTwin_Complete_Dataset/metadata/variable_metadata.json",
+        "size_bytes": 4588,
+        "compress_size": 649
+      },
+      {
+        "filename": "AeroTwin_Complete_Dataset/reports/dataset_documentation.md",
+        "size_bytes": 1835,
+        "compress_size": 973
+      },
+      {
+        "filename": "AeroTwin_Complete_Dataset/reports/dataset_quality_report.md",
+        "size_bytes": 3005,
+        "compress_size": 1607
+      },
+      {
+        "filename": "AeroTwin_Complete_Dataset/reports/dataset_summary.json",
+        "size_bytes": 15289,
+        "compress_size": 3827
+      },
+      {
+        "filename": "AeroTwin_Complete_Dataset/reports/extraction_log.txt",
+        "size_bytes": 1711,
+        "compress_size": 800
+      },
+      {
+        "filename": "AeroTwin_Complete_Dataset/reports/variable_statistics.csv",
+        "size_bytes": 4088,
+        "compress_size": 1967
+      },
+      {
+        "filename": "AeroTwin_Complete_Dataset/visualizations/01_pressure_contour.png",
+        "size_bytes": 183226,
+        "compress_size": 167228
+      },
+      {
+        "filename": "AeroTwin_Complete_Dataset/visualizations/02_horizontal_velocity_u_contour.png",
+        "size_bytes": 189918,
+        "compress_size": 174963
+      },
+      {
+        "filename": "AeroTwin_Complete_Dataset/visualizations/03_vertical_velocity_v_contour.png",
+        "size_bytes": 184784,
+        "compress_size": 169314
+      },
+      {
+        "filename": "AeroTwin_Complete_Dataset/visualizations/04_temperature_contour.png",
+        "size_bytes": 190517,
+        "compress_size": 174253
+      },
+      {
+        "filename": "AeroTwin_Complete_Dataset/visualizations/05_density_contour.png",
+        "size_bytes": 173877,
+        "compress_size": 157540
+      },
+      {
+        "filename": "AeroTwin_Complete_Dataset/visualizations/06_turbulent_viscosity_contour.png",
+        "size_bytes": 162772,
+        "compress_size": 140828
+      },
+      {
+        "filename": "AeroTwin_Complete_Dataset/visualizations/07_airfoil_geometry_visualization.png",
+        "size_bytes": 4621336,
+        "compress_size": 4603719
+      }
+    ]
+  },
+  "mesh_and_records": {
+    "nodes_count": 595315,
+    "cells_count": 593208,
+    "original_si_columns": [
+      "x",
+      "y",
+      "p",
+      "u",
+      "v",
+      "T",
+      "rho",
+      "mu_lam",
+      "nut",
+      "mu_t"
+    ],
+    "pinn_columns": [
+      "x",
+      "y",
+      "p",
+      "u",
+      "v",
+      "T",
+      "rho",
+      "mu_lam",
+      "nut",
+      "mu_t",
+      "x_star",
+      "y_star",
+      "u_star",
+      "v_star",
+      "Cp"
+    ]
+  },
+  "checksums": {
+    "cas_sha256": "6904FB70BB8F6B3008E1F27D446946B3EDC8AEED30A5695120A2B099BAAED163",
+    "dat_sha256": "DB48E2C10955DE1A17F3A40C38492E8FFCFF81B77E0EBDE5E800E029186D34AD",
+    "primary_csv_sha256": "3D37A19DBD85F4426E1AEA4E36E4961DABBDB228B685F39CA209795955E27328",
+    "primary_parquet_sha256": "68D3DBD520690F5B73688B9C282B7F85C18BAD31E41D1CA7957C3E35A79899A3",
+    "pinn_csv_sha256": "1E742AF72606D107AB17404A6DDD09ACB2C72CD13D0DE55613CFBD672F969703",
+    "pinn_parquet_sha256": "0E4D3F1BDF39E88D006870AF0062434A6341CC4366361499E41456D23CA7C627"
+  },
+  "verification_checks": {
+    "crc_integrity_pass": true,
+    "entry_count_23_pass": true,
+    "cas_dat_sha256_pass": true,
+    "nodes_595315_pass": true,
+    "cells_593208_pass": true,
+    "columns_10_and_15_pass": true,
+    "zero_nan_inf_dup_xy_pass": true,
+    "csv_vs_parquet_max_abs_diff_primary": {
+      "x": 7.105427357601002e-15,
+      "y": 7.105427357601002e-15,
+      "p": 1.4551915228366852e-11,
+      "u": 5.684341886080802e-14,
+      "v": 5.684341886080802e-14,
+      "T": 5.684341886080802e-14,
+      "rho": 2.220446049250313e-16,
+      "mu_lam": 3.3881317890172014e-21,
+      "nut": 9.997699283031958e-17,
+      "mu_t": 9.999054535747565e-17
+    },
+    "csv_vs_parquet_max_abs_diff_pinn": {
+      "x": 7.105427357601002e-15,
+      "y": 7.105427357601002e-15,
+      "p": 1.4551915228366852e-11,
+      "u": 5.684341886080802e-14,
+      "v": 5.684341886080802e-14,
+      "T": 5.684341886080802e-14,
+      "rho": 2.220446049250313e-16,
+      "mu_lam": 3.3881317890172014e-21,
+      "nut": 9.997699283031958e-17,
+      "mu_t": 9.999054535747565e-17,
+      "x_star": 2.842170943040401e-14,
+      "y_star": 2.842170943040401e-14,
+      "u_star": 4.440892098500626e-16,
+      "v_star": 4.440892098500626e-16,
+      "Cp": 8.881784197001252e-16
+    }
+  }
+}

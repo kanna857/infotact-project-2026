@@ -48,7 +48,7 @@ From section `39`:
 ## 3. Airfoil Wall Boundaries (`zone 12: extrados` & `zone 13: intrados`)
 
 ### 3.1 Velocity Boundary Condition (No-Slip Stationary Wall)
-From `.cas` section `39`: `(motion-bc . 0)`, `(shear-bc . 0)`, `(moving? . #f)`, `(u (constant . 0))`, `(v (constant . 0))`.  
+From `.cas` section `39`: `(motion-bc . 0)`, `(shear-bc . 0)`, `(moving? . #f)`, `(u (constant . 0))`, `(v (constant . 0))`.
 Verified in `.dat`: `SV_WALL_V = [0, 0, 0]` and `SV_FLUX = 0` on all `678 + 678 = 1,356` wall faces:
 $$u(x, y) = 0, \qquad v(x, y) = 0 \qquad \forall (x, y) \in \Gamma_{\text{extrados}} \cup \Gamma_{\text{intrados}}$$
 

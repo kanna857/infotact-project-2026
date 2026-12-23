@@ -1,8 +1,8 @@
 # AeroTwin M6 — Infrastructure Readiness Gate Report
 
-**Project:** AeroTwin — Unified Aerodynamic and Thermal Digital Twin Platform  
-**Active Workspace:** `c:\Users\dhanu\Downloads\infotact-project-2026-main\infotact-project-2026-main` *(requested path `C:\Users\padma\OneDrive\Desktop\INFOTECH` absent on host)*  
-**Assessment Date:** `2026-12-14` (`NO TRAINING`, `NO CODE EDITS`, `NO TEST-PARTITION ACCESS`)  
+**Project:** AeroTwin — Unified Aerodynamic and Thermal Digital Twin Platform
+**Active Workspace:** `c:\Users\dhanu\Downloads\infotact-project-2026-main\infotact-project-2026-main` *(requested path `C:\Users\padma\OneDrive\Desktop\INFOTECH` absent on host)*
+**Assessment Date:** `2026-12-14` (`NO TRAINING`, `NO CODE EDITS`, `NO TEST-PARTITION ACCESS`)
 **Overall M6 Training Readiness Gate:** **`BLOCKED`** *(Missing raw `.cas`/`.dat` & processed CSV on disk, CPU-only `torch==2.10.0+cpu`, and no NVIDIA CUDA GPU on this host.)*
 
 ---

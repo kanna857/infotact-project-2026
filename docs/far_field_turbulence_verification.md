@@ -1,6 +1,6 @@
 # AeroTwin – Far-Field Boundary Condition Verification (Zone 14)
 
-**Verification Date:** 2026-12-10  
+**Verification Date:** 2026-12-10
 **Target Files (Read-Only, Unmodified):**
 - `datasets/raw/NACA_0012_M03_AoA10_static_C0435.cas` (`fluent16.2.0 build-id: 10212`)
 - `datasets/raw/NACA_0012_M03_AoA10_static_C0435.dat`

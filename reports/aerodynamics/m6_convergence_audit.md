@@ -1,9 +1,9 @@
 # AeroTwin M6 — Aerodynamic PINN Convergence & Validation Audit
 
-**Project:** AeroTwin — Unified Aerodynamic and Thermal Digital Twin Platform  
-**Status:** **AUDIT COMPLETE & EXPERIMENT SUITE PREPARED (TRAINING NOT LAUNCHED — CUDA UNAVAILABLE)**  
-**Active Workspace:** `c:\Users\dhanu\Downloads\infotact-project-2026-main\infotact-project-2026-main` *(requested path `C:\Users\padma\OneDrive\Desktop\INFOTECH` absent on host)*  
-**Audit Date:** `2026-12-14` (`Python 3.13.3`, `torch==2.10.0+cpu`, `cuda_available=False`, `device_count=0`)  
+**Project:** AeroTwin — Unified Aerodynamic and Thermal Digital Twin Platform
+**Status:** **AUDIT COMPLETE & EXPERIMENT SUITE PREPARED (TRAINING NOT LAUNCHED — CUDA UNAVAILABLE)**
+**Active Workspace:** `c:\Users\dhanu\Downloads\infotact-project-2026-main\infotact-project-2026-main` *(requested path `C:\Users\padma\OneDrive\Desktop\INFOTECH` absent on host)*
+**Audit Date:** `2026-12-14` (`Python 3.13.3`, `torch==2.10.0+cpu`, `cuda_available=False`, `device_count=0`)
 **Safeguards Verified:** Zero access to sealed Task 18 `test` partition (`50,905` cells); zero edits to `src/thermal/`, `src/coupling/`, `src/models/`, or `src/training/`; zero checkpoint overwrites; zero training executed without CUDA.
 
 ---

@@ -1,13 +1,13 @@
 # AeroTwin — Task 15: Stage 1 Baseline PINN Architecture Design
 
-**Project Root:** `INFOTECH`  
-**Design Date:** December 11, 2026  
-**Approved Scope:** NACA 0012 baseline (`Mach = 0.3`, `AoA = 10°`, `c = 0.435 m`, steady compressible RANS, Tier 1 buffered spatial split, CPU-first `float64` physics reference).  
+**Project Root:** `INFOTECH`
+**Design Date:** December 11, 2026
+**Approved Scope:** NACA 0012 baseline (`Mach = 0.3`, `AoA = 10°`, `c = 0.435 m`, steady compressible RANS, Tier 1 buffered spatial split, CPU-first `float64` physics reference).
 
-> **Strict Pre-Training Confirmation:**  
-> - **No PINN training or optimization was performed** (`optimizer.step()` was never called).  
-> - **`src/training/` and `results/checkpoints/` remain completely empty** (no checkpoints generated).  
-> - **No CFD simulations were run**; all `.cas`, `.dat`, CSV, and historical verification files remain untouched.  
+> **Strict Pre-Training Confirmation:**
+> - **No PINN training or optimization was performed** (`optimizer.step()` was never called).
+> - **`src/training/` and `results/checkpoints/` remain completely empty** (no checkpoints generated).
+> - **No CFD simulations were run**; all `.cas`, `.dat`, CSV, and historical verification files remain untouched.
 > - **Full SA transport PDE remains disabled (`PROVISIONAL_INCONCLUSIVE`)**; **CUDA GPU execution remains `NOT VERIFIED`**.
 
 ---

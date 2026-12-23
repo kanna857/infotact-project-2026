@@ -1,8 +1,8 @@
 # AeroTwin — Verification Task 8: Method of Manufactured Solutions (MMS) Report
 
-**Project Root:** `INFOTECH`  
-**Verification Date:** December 10, 2026  
-**Framework:** PyTorch `2.13.0+cpu`, SymPy `1.14.0`, NumPy `2.4.4`, `pytest 9.1.1`  
+**Project Root:** `INFOTECH`
+**Verification Date:** December 10, 2026
+**Framework:** PyTorch `2.13.0+cpu`, SymPy `1.14.0`, NumPy `2.4.4`, `pytest 9.1.1`
 **Scope:** Independent symbolic-versus-autograd verification of `src/physics/` residual operators and boundary-condition AD routines over smooth 2D manufactured analytical fields. **Note:** MMS mathematically verifies continuous PyTorch derivative operators and flux signs against an analytical oracle; it does **not** constitute physical CFD validation, does **not** prove equivalence to Fluent's native finite-volume solver, and leaves incomplete SA transport terms explicitly marked `INCONCLUSIVE`.
 
 ---

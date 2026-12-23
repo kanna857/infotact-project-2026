@@ -1,7 +1,7 @@
 # AeroTwin — Verification Task 10: GPU Environment and Reproducibility Audit
 
-**Project Root:** `INFOTECH`  
-**Audit Date:** December 10, 2026  
+**Project Root:** `INFOTECH`
+**Audit Date:** December 10, 2026
 **Scope:** Complete environment, GPU/CUDA compatibility, deterministic execution, float32/float64 AD sensitivity, memory/runtime smoke benchmarks, and verification test-suite execution. No neural-network architectures were created, no packages were modified or silently installed, and no PINN training was started.
 
 ---

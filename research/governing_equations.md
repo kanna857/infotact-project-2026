@@ -1,6 +1,6 @@
 # AeroTwin – Governing Equations (2D Steady Compressible RANS + Spalart–Allmaras)
 
-> **Scope & Consistency:** All equations, constants, and constitutive laws below are derived for **2D steady, compressible, viscous, turbulent Reynolds-Averaged Navier–Stokes (RANS)** flow with the **energy equation enabled**, **ideal-gas air**, and the **Spalart–Allmaras (SA)** turbulence model, verified directly against `datasets/raw/NACA_0012_M03_AoA10_static_C0435.cas` (`fluent16.2.0`) and `datasets/processed/naca0012_cell_data.csv`.  
+> **Scope & Consistency:** All equations, constants, and constitutive laws below are derived for **2D steady, compressible, viscous, turbulent Reynolds-Averaged Navier–Stokes (RANS)** flow with the **energy equation enabled**, **ideal-gas air**, and the **Spalart–Allmaras (SA)** turbulence model, verified directly against `datasets/raw/NACA_0012_M03_AoA10_static_C0435.cas` (`fluent16.2.0`) and `datasets/processed/naca0012_cell_data.csv`.
 > Do **not** substitute incompressible ($\nabla \cdot \mathbf{u} = 0$) or constant-viscosity laminar equations for this dataset: inspection shows $\rho \in [0.6801, 1.2816]\ \text{kg/m}^3$, $T \in [246.98, 293.35]\ \text{K}$, $\text{Ma}_{\max} = 0.9696$, and $\mu_t / \mu_{\text{lam}} > 10^3$.
 
 ---
@@ -119,12 +119,12 @@ $$\mu_{\text{eff}}(x, y) = \mu_{\text{lam}}(T) + \mu_t(\rho, \tilde{\nu}, \mu_{\
 
 1. **Laminar Viscosity (Sutherland's Law, verified in `.cas` and `.dat`):**
    $$\mu_{\text{lam}}(T) = \mu_0 \left(\frac{T}{T_0}\right)^{3/2} \frac{T_0 + S}{T + S}$$
-   with `.cas` constants $\mu_0 = 1.716 \times 10^{-5}\ \text{Pa}\cdot\text{s}$, $T_0 = 273.11\ \text{K}$, $S = 110.56\ \text{K}$.  
+   with `.cas` constants $\mu_0 = 1.716 \times 10^{-5}\ \text{Pa}\cdot\text{s}$, $T_0 = 273.11\ \text{K}$, $S = 110.56\ \text{K}$.
    *Verified against all `593,208` CSV cells: maximum relative difference $= 6.75 \times 10^{-8}$.*
 
 2. **Turbulent Eddy Viscosity (Spalart–Allmaras Closure):**
    $$\mu_t = \rho \tilde{\nu} f_{v1}(\chi), \qquad \chi = \frac{\rho \tilde{\nu}}{\mu_{\text{lam}}} = \frac{\tilde{\nu}}{\nu}, \qquad f_{v1}(\chi) = \frac{\chi^3}{\chi^3 + C_{v1}^3}$$
-   with `.cas` constant `nut-cv1 = 7.1`.  
+   with `.cas` constant `nut-cv1 = 7.1`.
    *Verified against all `593,208` CSV cells: maximum absolute difference $= 1.67 \times 10^{-16}\ \text{Pa}\cdot\text{s}$ (max relative error $3.15 \times 10^{-12}$ for $\mu_t > 10^{-10}$).*
 
 ---
@@ -135,7 +135,7 @@ The Spalart–Allmaras one-equation model transports the modified kinematic eddy
 
 ### 5.1 Transport Equation
 
-**Conservative / Fluent density-weighted form vs. standard kinematic form:**  
+**Conservative / Fluent density-weighted form vs. standard kinematic form:**
 In compressible RANS solvers (such as Fluent's implementation of SA with variable $\rho$), the steady transport of $\tilde{\nu}$ takes the form:
 
 $$\frac{\partial (\rho u \tilde{\nu})}{\partial x} + \frac{\partial (\rho v \tilde{\nu})}{\partial y} = G_{\nu} + \frac{1}{\sigma_{\tilde{\nu}}} \left[ \frac{\partial}{\partial x}\left( (\mu_{\text{lam}} + \rho \tilde{\nu}) \frac{\partial \tilde{\nu}}{\partial x} \right) + \frac{\partial}{\partial y}\left( (\mu_{\text{lam}} + \rho \tilde{\nu}) \frac{\partial \tilde{\nu}}{\partial y} \right) + C_{b2} \rho \left( \left(\frac{\partial \tilde{\nu}}{\partial x}\right)^2 + \left(\frac{\partial \tilde{\nu}}{\partial y}\right)^2 \right) \right] - Y_{\nu}$$

@@ -1,6 +1,6 @@
 # AeroTwin M2 — 3D Transient Thermal Conduction Problem Formulation
 
-**Module:** `src/thermal/` (Independent Standalone Foundation)  
+**Module:** `src/thermal/` (Independent Standalone Foundation)
 **Scope:** Mathematically verified 3D transient solid heat-conduction PINN engine on synthetic rectangular domains. No real turbine blade geometry or superalloy properties are claimed or invented.
 
 ---

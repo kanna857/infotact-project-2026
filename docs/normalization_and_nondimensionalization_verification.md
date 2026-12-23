@@ -1,7 +1,7 @@
 # AeroTwin — Verification Task 6: Dataset Normalization and Non-Dimensionalization Audit
 
-**Project Root:** `INFOTECH`  
-**Audit Date:** December 10, 2026  
+**Project Root:** `INFOTECH`
+**Audit Date:** December 10, 2026
 **Audit Scope:** Read-only mathematical, dimensional, and statistical audit of the baseline NACA 0012 dataset (`Mach = 0.3`, `AoA = 10°`, `c = 0.435 m`) and proposed PINN non-dimensionalization / scaling design.
 
 ---

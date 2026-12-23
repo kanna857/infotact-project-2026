@@ -1,8 +1,8 @@
 # AeroTwin – Initial CFD Dataset Inspection Report
 
-**Inspection Date:** 2026-12-10  
-**Dataset Location:** `datasets/raw/`  
-**Environment:** Python `3.14.0` (`C:\Python314\python.exe`, Windows x64), **without** ANSYS Fluent installed.  
+**Inspection Date:** 2026-12-10
+**Dataset Location:** `datasets/raw/`
+**Environment:** Python `3.14.0` (`C:\Python314\python.exe`, Windows x64), **without** ANSYS Fluent installed.
 **Restrictions Observed:** Read-only inspection only; original `.cas` and `.dat` files were not modified, no synthetic values were generated, no CSV files were exported, and no PINN training was started.
 
 ---
@@ -29,6 +29,7 @@
   - Binary field variables: section `3300` (`float64`, `<f8`), plus wall heat-transfer coefficient in section `3314` and residuals in section `3302`
 
 ### Open-Source Reader Availability in Current Python Environment
+
 | Library | Status | Role / Compatibility Notes |
 |---|---|---|
 | `numpy` (`2.4.4`) | **Installed** | Used directly to parse and verify all `.cas` and `.dat` binary sections |
@@ -121,6 +122,7 @@ All three core aerodynamic target variables are present, readable, and complete 
 - **Reference $\gamma$:** `1.4`
 
 ### Zones & Boundary Conditions (`.cas` Section 39)
+
 | Zone ID | Type | Name | Entity Count | Verified Conditions |
 |---|---|---|---|---|
 | `10` | `fluid` | `fluid` | `593,208` cells | Material: `air`; steady RANS (`rp-unsteady? . #f`), energy ON (`rf-energy? . #t`), Spalart–Allmaras (`rp-sa? . 1`) |

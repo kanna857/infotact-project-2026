@@ -1,0 +1,191 @@
+{
+  "primary_dataset_columns": [
+    {
+      "order": 1,
+      "column": "x",
+      "fluent_sv": "SV_CENTROID_SLIDE[0]",
+      "unit": "m",
+      "dtype": "float64",
+      "description": "Cell centroid x-coordinate in physical Cartesian frame"
+    },
+    {
+      "order": 2,
+      "column": "y",
+      "fluent_sv": "SV_CENTROID_SLIDE[1]",
+      "unit": "m",
+      "dtype": "float64",
+      "description": "Cell centroid y-coordinate in physical Cartesian frame"
+    },
+    {
+      "order": 3,
+      "column": "p",
+      "fluent_sv": "SV_P",
+      "unit": "Pa",
+      "dtype": "float64",
+      "description": "Static pressure"
+    },
+    {
+      "order": 4,
+      "column": "u",
+      "fluent_sv": "SV_U",
+      "unit": "m/s",
+      "dtype": "float64",
+      "description": "Horizontal x-velocity component"
+    },
+    {
+      "order": 5,
+      "column": "v",
+      "fluent_sv": "SV_V",
+      "unit": "m/s",
+      "dtype": "float64",
+      "description": "Vertical y-velocity component"
+    },
+    {
+      "order": 6,
+      "column": "T",
+      "fluent_sv": "SV_T",
+      "unit": "K",
+      "dtype": "float64",
+      "description": "Static temperature"
+    },
+    {
+      "order": 7,
+      "column": "rho",
+      "fluent_sv": "SV_DENSITY",
+      "unit": "kg/m^3",
+      "dtype": "float64",
+      "description": "Fluid mass density"
+    },
+    {
+      "order": 8,
+      "column": "mu_lam",
+      "fluent_sv": "SV_MU_LAM",
+      "unit": "Pa*s",
+      "dtype": "float64",
+      "description": "Laminar dynamic viscosity"
+    },
+    {
+      "order": 9,
+      "column": "nut",
+      "fluent_sv": "SV_NUT",
+      "unit": "m^2/s",
+      "dtype": "float64",
+      "description": "Turbulent kinematic eddy viscosity (Spalart-Allmaras)"
+    },
+    {
+      "order": 10,
+      "column": "mu_t",
+      "fluent_sv": "SV_MU_T",
+      "unit": "Pa*s",
+      "dtype": "float64",
+      "description": "Turbulent dynamic eddy viscosity"
+    }
+  ],
+  "pinn_training_columns": [
+    {
+      "order": 1,
+      "column": "x",
+      "unit": "m",
+      "dtype": "float64",
+      "description": "Cell centroid x-coordinate in physical Cartesian frame"
+    },
+    {
+      "order": 2,
+      "column": "y",
+      "unit": "m",
+      "dtype": "float64",
+      "description": "Cell centroid y-coordinate in physical Cartesian frame"
+    },
+    {
+      "order": 3,
+      "column": "p",
+      "unit": "Pa",
+      "dtype": "float64",
+      "description": "Static pressure"
+    },
+    {
+      "order": 4,
+      "column": "u",
+      "unit": "m/s",
+      "dtype": "float64",
+      "description": "Horizontal x-velocity component"
+    },
+    {
+      "order": 5,
+      "column": "v",
+      "unit": "m/s",
+      "dtype": "float64",
+      "description": "Vertical y-velocity component"
+    },
+    {
+      "order": 6,
+      "column": "T",
+      "unit": "K",
+      "dtype": "float64",
+      "description": "Static temperature"
+    },
+    {
+      "order": 7,
+      "column": "rho",
+      "unit": "kg/m^3",
+      "dtype": "float64",
+      "description": "Fluid mass density"
+    },
+    {
+      "order": 8,
+      "column": "mu_lam",
+      "unit": "Pa*s",
+      "dtype": "float64",
+      "description": "Laminar dynamic viscosity"
+    },
+    {
+      "order": 9,
+      "column": "nut",
+      "unit": "m^2/s",
+      "dtype": "float64",
+      "description": "Turbulent kinematic eddy viscosity (Spalart-Allmaras)"
+    },
+    {
+      "order": 10,
+      "column": "mu_t",
+      "unit": "Pa*s",
+      "dtype": "float64",
+      "description": "Turbulent dynamic eddy viscosity"
+    },
+    {
+      "order": 11,
+      "column": "x_star",
+      "unit": "-",
+      "dtype": "float64",
+      "description": "Nondimensional x-coordinate: x / 0.435"
+    },
+    {
+      "order": 12,
+      "column": "y_star",
+      "unit": "-",
+      "dtype": "float64",
+      "description": "Nondimensional y-coordinate: y / 0.435"
+    },
+    {
+      "order": 13,
+      "column": "u_star",
+      "unit": "-",
+      "dtype": "float64",
+      "description": "Nondimensional horizontal velocity: u / 102.0225"
+    },
+    {
+      "order": 14,
+      "column": "v_star",
+      "unit": "-",
+      "dtype": "float64",
+      "description": "Nondimensional vertical velocity: v / 102.0225"
+    },
+    {
+      "order": 15,
+      "column": "Cp",
+      "unit": "-",
+      "dtype": "float64",
+      "description": "Pressure coefficient: (p - 101325) / (0.5 * 1.22570 * 102.0225^2)"
+    }
+  ]
+}

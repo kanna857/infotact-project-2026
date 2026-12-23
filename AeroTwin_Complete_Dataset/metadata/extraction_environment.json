@@ -1,0 +1,15 @@
+{
+  "extracted_at_utc": "2026-12-22T15:06:01.706927+00:00",
+  "os": "Windows-11-10.0.26300-SP0",
+  "python_version": "3.13.3 (tags/v3.13.3:6280bb5, Apr  8 2025, 14:47:33) [MSC v.1943 64 bit (AMD64)]",
+  "packages": {
+    "numpy": "2.4.2",
+    "pandas": "3.0.1",
+    "pyarrow": "27.0.0",
+    "matplotlib": "3.10.8",
+    "scipy": "1.17.1"
+  },
+  "extraction_script": "scripts/package_aerotwin_dataset.py",
+  "source_archive_path": "C:\\Users\\dhanu\\Downloads\\NACA 0012_M03_AoA10.zip",
+  "source_archive_sha256": "8344A34BD9D6588A97D0A1AB5F00F84043AE7647A95F1FF0F176C55069E8DC93"
+}

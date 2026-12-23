@@ -1,7 +1,7 @@
 # AeroTwin – Spalart–Allmaras Turbulence Model Verification
 
-**Verification Date:** 2026-12-10  
-**Project Root:** `INFOTECH`  
+**Verification Date:** 2026-12-10
+**Project Root:** `INFOTECH`
 **Source Files (Read-Only, Unmodified):**
 - `datasets/raw/NACA_0012_M03_AoA10_static_C0435.cas` (`31,098,827` bytes, `fluent16.2.0 build-id: 10212`)
 - `datasets/raw/NACA_0012_M03_AoA10_static_C0435.dat` (`100,231,100` bytes, `fluent16.2.0 build-id: 10212`)

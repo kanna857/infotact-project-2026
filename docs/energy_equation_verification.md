@@ -1,7 +1,7 @@
 # AeroTwin – Compressible Energy Equation Verification
 
-**Verification Date:** 2026-12-10  
-**Project Root:** `INFOTECH`  
+**Verification Date:** 2026-12-10
+**Project Root:** `INFOTECH`
 **Scope:** Phase 2 Pre-Training Verification Item #2 — Read-only verification of the energy model, thermal properties, Sutherland viscosity, adiabatic wall treatment, and finite-volume energy balance. No raw/processed files were modified, no simulations were run, no PINN training was started, and Spalart–Allmaras transport verification has not begun.
 
 ---
@@ -17,6 +17,7 @@
 ## 2. Exact Energy-Model Settings Inspected in `.cas`
 
 ### Explicit `.cas` Settings (Sections `37`, `39`, and `context/map`)
+
 | Parameter | Exact `.cas` Entry | Meaning |
 |---|---|---|
 | Energy enabled | `(rf-energy? . #t)` | Energy equation active |

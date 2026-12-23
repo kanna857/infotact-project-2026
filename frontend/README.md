@@ -1,7 +1,7 @@
 # AeroTwin M4 Digital Twin Frontend & FastAPI Dashboard
 
-**Project:** AeroTwin — Unified Aerodynamic and Thermal Digital Twin Platform  
-**Organization:** Infotact Solutions  
+**Project:** AeroTwin — Unified Aerodynamic and Thermal Digital Twin Platform
+**Organization:** Infotact Solutions
 
 This directory contains the interactive React + TypeScript + Three.js frontend dashboard (`frontend/`), paired with the read-only Python FastAPI backend (`../backend/`).
 

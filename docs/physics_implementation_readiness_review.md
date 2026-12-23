@@ -1,8 +1,8 @@
 # AeroTwin — Task 11: Consolidated Physics Implementation Readiness Review
 
-**Project Root:** `INFOTECH`  
-**Review Date:** December 10, 2026  
-**Scope:** Documentation-led readiness review synthesizing Pre-Training Verification Tasks 1–10 and audited modules in [`src/physics/`](../src/physics/) and [`src/data/`](../src/data/).  
+**Project Root:** `INFOTECH`
+**Review Date:** December 10, 2026
+**Scope:** Documentation-led readiness review synthesizing Pre-Training Verification Tasks 1–10 and audited modules in [`src/physics/`](../src/physics/) and [`src/data/`](../src/data/).
 **Training & Architecture Status:** **PINN neural-network architecture creation (`src/models/`) and PINN training (`src/training/`, `results/checkpoints/`) have NOT started.**
 
 ---

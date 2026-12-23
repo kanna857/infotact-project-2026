@@ -1,9 +1,9 @@
 # AeroTwin — Unified Aerodynamic and Thermal Digital Twin Architecture
 
-**Official Project:** Infotact Solutions — AeroTwin: Physics-Informed Neural Networks  
-**Document Type:** Synchronized Architecture & Implementation Specification  
-**Traceability Matrix:** [requirements_traceability.md](requirements_traceability.md)  
-**Master Progress Report:** [../project/aerotwin_master_progress_report.md](../project/aerotwin_master_progress_report.md)  
+**Official Project:** Infotact Solutions — AeroTwin: Physics-Informed Neural Networks
+**Document Type:** Synchronized Architecture & Implementation Specification
+**Traceability Matrix:** [requirements_traceability.md](requirements_traceability.md)
+**Master Progress Report:** [../project/aerotwin_master_progress_report.md](../project/aerotwin_master_progress_report.md)
 **Audit Basis:** Repository audit and non-destructive verification checks synchronized across M1–M4 (`NO TRAINING`, `NO SEALED TEST-SET ACCESS`, `NO UNVERIFIED CLAIMS`)
 
 ---

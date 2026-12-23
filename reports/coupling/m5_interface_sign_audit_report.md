@@ -1,8 +1,8 @@
 # AeroTwin M5 — Independent Interface Sign-Convention Audit Report
 
-**Project:** AeroTwin — Unified Aerodynamic and Thermal Digital Twin Platform  
-**Scope:** Independent first-principles audit of `src/coupling/` normal orientation, Fourier heat-flux continuity, and convective Robin boundary-condition sign conventions (`NO TRAINING`, `NO SEALED TEST-SET ACCESS`, `NO REAL TURBINE CLAIM`).  
-**Active Workspace:** `c:\Users\dhanu\Downloads\infotact-project-2026-main\infotact-project-2026-main` *(requested path `C:\Users\padma\OneDrive\Desktop\INFOTECH` absent on host)*  
+**Project:** AeroTwin — Unified Aerodynamic and Thermal Digital Twin Platform
+**Scope:** Independent first-principles audit of `src/coupling/` normal orientation, Fourier heat-flux continuity, and convective Robin boundary-condition sign conventions (`NO TRAINING`, `NO SEALED TEST-SET ACCESS`, `NO REAL TURBINE CLAIM`).
+**Active Workspace:** `c:\Users\dhanu\Downloads\infotact-project-2026-main\infotact-project-2026-main` *(requested path `C:\Users\padma\OneDrive\Desktop\INFOTECH` absent on host)*
 **Audit Date:** `2026-12-14` (`Python 3.13.3`, `torch==2.10.0+cpu`, `sympy`)
 
 ---

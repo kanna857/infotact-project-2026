@@ -1,6 +1,6 @@
 # AeroTwin – PINN Mathematical Formulation (2D Steady Compressible RANS + SA)
 
-> **Status:** Mathematical design specification only. No PINN model or training has been implemented yet.  
+> **Status:** Mathematical design specification only. No PINN model or training has been implemented yet.
 > **Governing Reference:** [governing_equations.md](../research/governing_equations.md) and [boundary_conditions.md](../research/boundary_conditions.md).
 
 ---
@@ -45,7 +45,7 @@ $$\hat{\mathbf{q}}(x^*, y^*) = \big(\hat{u}^*,\ \hat{v}^*,\ \hat{p}^*,\ \hat{T}^
   - $\hat{T}^* = \text{softplus}(\eta_T) + \epsilon_T$
   - $\hat{\tilde{\nu}}^* = \text{softplus}(\eta_\nu)$ (or smooth non-negative mapping allowing $\tilde{\nu} \to 0$ cleanly at walls)
 
-**Why $\rho$ is NOT predicted as a 6th independent output:**  
+**Why $\rho$ is NOT predicted as a 6th independent output:**
 Instead of predicting $\hat{\rho}$ separately and adding an algebraic EOS penalty, we enforce the Ideal Gas Equation of State **exactly by construction**:
 $$\hat{\rho} = \frac{\hat{p}}{R \hat{T}} \qquad \left(\text{dimensionless: } \hat{\rho}^* = \gamma M_\infty^2 \frac{\hat{p}^*}{\hat{T}^*}\right)$$
 This eliminates EOS inconsistency and reduces the output dimension from 6 to 5.

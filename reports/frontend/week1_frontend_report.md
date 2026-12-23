@@ -1,7 +1,7 @@
 # AeroTwin Week 1 — React + Three.js Frontend Report
 
-**Project:** AeroTwin — Unified Aerodynamic and Thermal Digital Twin  
-**Directory:** `frontend/`  
+**Project:** AeroTwin — Unified Aerodynamic and Thermal Digital Twin
+**Directory:** `frontend/`
 **Status:** Build & Dev Server Verified (`tsc -b && vite build` passes; `vite` ready at `http://127.0.0.1:5173/`); Automated Chrome Screenshot Capture Blocked by Missing DevTools Port
 
 ---

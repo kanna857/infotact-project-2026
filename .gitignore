@@ -4,14 +4,20 @@ __pycache__/
 .pytest_cache/
 .ipynb_checkpoints/
 
-# Large binary CFD files and extracted CSV (>100 MB GitHub limit)
-# Preserved locally; regenerate CSV from local raw files via src/data/extract_naca0012.py
+# Large binary CFD files and extracted CSV/Parquet archives (>100 MB GitHub limit)
+# Preserved locally; regenerate CSV from local raw files via src/data/extract_naca0012.py or scripts/package_aerotwin_dataset.py
 *.cas
 *.dat
+*.parquet
 datasets/raw/
 datasets/processed/naca0012_cell_data.csv
+AeroTwin_Complete_Dataset.zip
+AeroTwin_Complete_Dataset/datasets/
 
-# Future model checkpoints (not created yet)
+# Model checkpoints (local only)
+*.pt
+*.pth
+*.ckpt
 results/checkpoints/*.pt
 results/checkpoints/*.pth
 results/checkpoints/*.ckpt

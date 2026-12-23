@@ -1,8 +1,8 @@
 # AeroTwin M2 — 3D Transient Thermal PINN Foundation Verification Report
 
-**Project:** AeroTwin — Unified Aerodynamic and Thermal Digital Twin Platform  
-**Status:** **PASS** *(Standalone 3D transient heat-conduction PyTorch PINN foundation mathematically verified against independent SymPy `float64` oracles; no real turbine blade CAD, superalloy properties, or CHT validation claimed.)*  
-**Project Root:** `C:\Users\padma\OneDrive\Desktop\INFOTECH`  
+**Project:** AeroTwin — Unified Aerodynamic and Thermal Digital Twin Platform
+**Status:** **PASS** *(Standalone 3D transient heat-conduction PyTorch PINN foundation mathematically verified against independent SymPy `float64` oracles; no real turbine blade CAD, superalloy properties, or CHT validation claimed.)*
+**Project Root:** `C:\Users\padma\OneDrive\Desktop\INFOTECH`
 **Execution Date:** `2026-12-11` (`torch==2.13.0+cpu`, `sympy==1.14.0`, Python `3.14.0`)
 
 ---

@@ -1,8 +1,8 @@
 # AeroTwin M3 — 3D Geometry and Turbine Blade Mesh Pipeline Report
 
-**Project:** AeroTwin — Unified Aerodynamic and Thermal Digital Twin Platform  
-**Status:** **PASS** *(Reproducible 3D geometry & mesh pipeline verified across STL, OBJ, PLY, VTK, VTU, and Gmsh MSH formats using a clearly labeled synthetic demonstration blade and tetrahedral test box; no real turbine CAD or thermal simulation claimed.)*  
-**Project Root:** `C:\Users\padma\OneDrive\Desktop\INFOTECH`  
+**Project:** AeroTwin — Unified Aerodynamic and Thermal Digital Twin Platform
+**Status:** **PASS** *(Reproducible 3D geometry & mesh pipeline verified across STL, OBJ, PLY, VTK, VTU, and Gmsh MSH formats using a clearly labeled synthetic demonstration blade and tetrahedral test box; no real turbine CAD or thermal simulation claimed.)*
+**Project Root:** `C:\Users\padma\OneDrive\Desktop\INFOTECH`
 **Execution Date:** `2026-12-11`
 
 ---

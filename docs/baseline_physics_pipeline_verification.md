@@ -1,15 +1,15 @@
 # AeroTwin — Task 12: Baseline Physics Data Pipeline Verification
 
-**Project Root:** `INFOTECH`  
-**Milestone:** Pre-Model, Pre-Training Data + Physics Pipeline Integration  
-**Date:** December 10, 2026  
+**Project Root:** `INFOTECH`
+**Milestone:** Pre-Model, Pre-Training Data + Physics Pipeline Integration
+**Date:** December 10, 2026
 
-> **Scope & Status Statement:**  
-> - **No neural-network architecture was created** (`src/models/` remains empty).  
-> - **No PINN training or optimization was performed** (`src/training/` and `results/checkpoints/` remain empty).  
-> - **No CFD simulations were run.**  
-> - **Full Spalart–Allmaras transport PDE remains blocked (`PROVISIONAL_INCONCLUSIVE`).**  
-> - **Multi-condition generalization (`Tiers 2–4`) remains blocked pending additional CFD cases.**  
+> **Scope & Status Statement:**
+> - **No neural-network architecture was created** (`src/models/` remains empty).
+> - **No PINN training or optimization was performed** (`src/training/` and `results/checkpoints/` remain empty).
+> - **No CFD simulations were run.**
+> - **Full Spalart–Allmaras transport PDE remains blocked (`PROVISIONAL_INCONCLUSIVE`).**
+> - **Multi-condition generalization (`Tiers 2–4`) remains blocked pending additional CFD cases.**
 > - **CUDA / GPU execution remains `NOT VERIFIED`** (CPU `float64` reference & `float32` comparison only).
 
 ---

@@ -1,7 +1,7 @@
 # AeroTwin – Phase 2: CFD Exploratory Data Analysis Report
 
-**Dataset:** `datasets/processed/naca0012_cell_data.csv` (`593,208` rows × `10` columns, SI units)  
-**Configuration:** NACA 0012 (`c = 0.435 m`), $M_\infty = 0.3$, $\alpha = 10^\circ$, Steady Compressible RANS, Spalart–Allmaras Turbulence Model  
+**Dataset:** `datasets/processed/naca0012_cell_data.csv` (`593,208` rows × `10` columns, SI units)
+**Configuration:** NACA 0012 (`c = 0.435 m`), $M_\infty = 0.3$, $\alpha = 10^\circ$, Steady Compressible RANS, Spalart–Allmaras Turbulence Model
 **Artifacts:** [notebooks/03_exploratory_data_analysis.ipynb](../notebooks/03_exploratory_data_analysis.ipynb), [src/visualization/eda_naca0012.py](../src/visualization/eda_naca0012.py), [results/metrics/eda_summary.json](../results/metrics/eda_summary.json), `results/figures/*.png`
 
 ---

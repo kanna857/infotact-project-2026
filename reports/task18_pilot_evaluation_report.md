@@ -1,9 +1,9 @@
 # AeroTwin — Task 18: Pilot Evaluation and Aerodynamic Validation Report
 
-**Evaluation Scope:** Strictly Read-Only One-Time Final Evaluation of the Task 17 Pilot Checkpoint  
-**Project Root:** `C:\Users\padma\OneDrive\Desktop\INFOTECH`  
-**Evaluated Checkpoint:** `results/experiments/task17_pilot_m03_aoa10_20261211T054209Z_34ef94f5/checkpoints/best_val_model.pt` (`epoch = 5`, `checkpoint_label = "best_val"`)  
-**Evaluation Date (UTC):** `2026-12-11T06:08:05Z` (`runtime = 173.01 s`, CPU `float64`)  
+**Evaluation Scope:** Strictly Read-Only One-Time Final Evaluation of the Task 17 Pilot Checkpoint
+**Project Root:** `C:\Users\padma\OneDrive\Desktop\INFOTECH`
+**Evaluated Checkpoint:** `results/experiments/task17_pilot_m03_aoa10_20261211T054209Z_34ef94f5/checkpoints/best_val_model.pt` (`epoch = 5`, `checkpoint_label = "best_val"`)
+**Evaluation Date (UTC):** `2026-12-11T06:08:05Z` (`runtime = 173.01 s`, CPU `float64`)
 
 ---
 
@@ -11,8 +11,8 @@
 
 This report presents a comprehensive, strictly read-only evaluation of the Task 17 Stage 1 PINN pilot (`best_val_model.pt`) against ANSYS Fluent `16.2.0` compressible RANS CFD reference data (`NACA 0012`, `M = 0.3`, `AoA = 10°`, `c = 0.435 m`) on the previously untouched **Tier 1 test partition (`50,905` cells)** plus full-ROI interpolated contour visualizations (`372,070` cells).
 
-**Scientific Assessment:**  
-**Does the Task 17 pilot model demonstrate promising baseline aerodynamic predictive performance? NO — not yet.**  
+**Scientific Assessment:**
+**Does the Task 17 pilot model demonstrate promising baseline aerodynamic predictive performance? NO — not yet.**
 Although Task 17 optimization decreased training and validation losses monotonically over 5 epochs (`val_total_loss: 3.4688 -> 1.0809`), evaluation against the untouched `test` partition shows that after only `100` optimizer steps with `data` weight `0.1`, the pilot severely underpredicts flow velocities (`u` MAE `65.72 m/s`, Relative $L_2$ `0.8619`; `v` MAE `6.47 m/s`, Relative $L_2$ `0.7112`) and misses the airfoil suction/stagnation pressure extrema (`Cp` MAE `0.1618`, `Cp` RMSE `0.2000`, gauge pressure Relative $L_2$ `0.9575`). Near the far field (`far_field_outer`), errors are much smaller (`u` MAE `2.93 m/s`, `p` MAE `91.69 Pa`), whereas near the boundary layer and trailing-edge wake, strong early wall-BC enforcement pulls velocities near zero across an overly broad region (`u` mean `1.08 m/s` vs. CFD `78.33 m/s` in `upper_lower_bl_near`).
 
 Conversely, all numerical, physical-constraint, and evaluation engineering checks passed cleanly: parameters remained bit-identical (`max_parameter_delta = 0.0`), zero test leakage occurred, all outputs and AD PDE residuals remained strictly finite, and the full verification suite cleanly diagnoses exactly where and why the short pilot underfits.
@@ -159,7 +159,7 @@ Inspected in [trailing_edge_wake_metrics.json](file:///C:/Users/padma/OneDrive/D
 
 ## 12. Automated Tests & Final Assessment
 
-- **Evaluation Test Suite (`tests/evaluation/test_task18_evaluation.py`):**  
+- **Evaluation Test Suite (`tests/evaluation/test_task18_evaluation.py`):**
   `C:\Python314\python.exe -m pytest tests/evaluation -v` → **5 passed in 53.09s** (exit code `0`), verifying checkpoint freezing, split integrity, `Cp` & metric calculations, finite batched inference/residuals, triangulation masking, all 12 figure outputs, and zero weight modification.
 - **Next Steps (Pending Human Review):**
   1. Rebalance loss weights (e.g., higher supervised `data` weight or staged curriculum: data/BC warmup or separate wall/far-field weighting so the no-slip wall does not collapse near-field velocity in early steps).

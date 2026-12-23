@@ -1,12 +1,12 @@
 # AeroTwin — Task 14: Final Physics Formulation and Numerical Stability Audit
 
-**Project Root:** `INFOTECH`  
-**Audit Date:** December 11, 2026  
-**Scope:** Forensic resolution and classification of remaining formulation, solver-flag, boundary-condition, and numerical-stability questions identified across Tasks 1–13 prior to any neural-network architecture or PINN training.  
+**Project Root:** `INFOTECH`
+**Audit Date:** December 11, 2026
+**Scope:** Forensic resolution and classification of remaining formulation, solver-flag, boundary-condition, and numerical-stability questions identified across Tasks 1–13 prior to any neural-network architecture or PINN training.
 
-> **Strict Restrictions Confirmed:**  
-> - **No neural-network architecture created** (`src/models/` empty).  
-> - **No PINN training or optimization started** (`src/training/`, `results/checkpoints/` empty).  
+> **Strict Restrictions Confirmed:**
+> - **No neural-network architecture created** (`src/models/` empty).
+> - **No PINN training or optimization started** (`src/training/`, `results/checkpoints/` empty).
 > - **No CFD simulations executed**; original `.cas`, `.dat`, processed `.csv`, EDA figures, and historical verification reports preserved untouched.
 
 ---

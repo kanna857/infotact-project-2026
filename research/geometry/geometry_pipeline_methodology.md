@@ -1,6 +1,6 @@
 # AeroTwin M3 — 3D Geometry and Mesh Pipeline Methodology
 
-**Module:** `src/geometry/`  
+**Module:** `src/geometry/`
 **Scope:** Reusable 3D mesh ingestion, validation, processing, coordinate transformation, zone tagging, collocation sampling, visualization, Thermal PINN input adaptation, and frontend export. Because no real turbine blade CAD file exists in the repository, validation uses a parametric **synthetic demonstration blade (`SYNTHETIC_DEMONSTRATION_GEOMETRY_NOT_REAL_CAD`)** and a structured tetrahedral reference block.
 
 ---

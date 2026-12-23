@@ -1,8 +1,8 @@
 # AeroTwin — Verification Task 9: Data Splitting and Leakage Prevention Audit
 
-**Project Root:** `INFOTECH`  
-**Audit Date:** December 10, 2026  
-**Framework:** `pytest 9.1.1`, NumPy `2.4.4`, Pandas `2.3.3`, SciPy `1.17.1`  
+**Project Root:** `INFOTECH`
+**Audit Date:** December 10, 2026
+**Framework:** `pytest 9.1.1`, NumPy `2.4.4`, Pandas `2.3.3`, SciPy `1.17.1`
 **Scope:** Deterministic spatial splitting, topological mesh-edge isolation, train-only normalization guards, and multi-condition split architecture. **Important Limitation:** Only one operating condition (`Baseline: Mach = 0.3, AoA = 10°`) exists today; unseen-condition generalization cannot be tested or claimed until additional CFD simulations exist.
 
 ---

@@ -1,7 +1,7 @@
 # AeroTwin M6 — Aerodynamic Validation & Experiment Comparison Report
 
-**Scope:** Quantitative validation-only (`val` partition, `N = 39,290` cells) comparison of existing Task 17 and Task 19 runs plus the prepared M6 controlled experiment sequence.  
-**Data Governance:** **Zero Task 18 `test` data, labels, metrics, or predictions are used.** All metrics below come strictly from `results/experiments/task19_training_improvement/metrics/experiment_comparison.json` and `metrics.jsonl` (`val` partition).  
+**Scope:** Quantitative validation-only (`val` partition, `N = 39,290` cells) comparison of existing Task 17 and Task 19 runs plus the prepared M6 controlled experiment sequence.
+**Data Governance:** **Zero Task 18 `test` data, labels, metrics, or predictions are used.** All metrics below come strictly from `results/experiments/task19_training_improvement/metrics/experiment_comparison.json` and `metrics.jsonl` (`val` partition).
 **Companion Audit:** [m6_convergence_audit.md](m6_convergence_audit.md)
 
 ---

@@ -1,7 +1,7 @@
 # AeroTwin – Geometric Wall-Distance Verification (`SV_WALL_DIST`)
 
-**Verification Date:** 2026-12-10  
-**Project Root:** `INFOTECH`  
+**Verification Date:** 2026-12-10
+**Project Root:** `INFOTECH`
 **Scope:** Phase 2 Pre-Training Verification Item #4 — Read-only geometric comparison of Fluent's `SV_WALL_DIST` against exact Euclidean distance to the reconstructed computational airfoil wall segments. No files were modified, no simulations were run, no discrete PDE residual verification (Task #5) or PINN training was started.
 
 ---

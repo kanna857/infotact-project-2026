@@ -1,8 +1,8 @@
 # AeroTwin M4 — Interactive 3D Digital Twin Dashboard Report
 
-**Project:** AeroTwin — Unified Aerodynamic and Thermal Digital Twin Platform  
-**Organization:** Infotact Solutions  
-**Date:** 2026-12-11  
+**Project:** AeroTwin — Unified Aerodynamic and Thermal Digital Twin Platform
+**Organization:** Infotact Solutions
+**Date:** 2026-12-11
 
 ---
 

@@ -1,7 +1,7 @@
 # Task 19 — Initial Diagnostic Report (Train & Validation Data Only)
 
-**Project:** AeroTwin  
-**Scope:** Root-cause investigation of Task 17/18 aerodynamic under-prediction before running Task 19 experiments.  
+**Project:** AeroTwin
+**Scope:** Root-cause investigation of Task 17/18 aerodynamic under-prediction before running Task 19 experiments.
 **Data Protection Compliance:** Tier 1 **`test` partition (`50,905` cells) is strictly SEALED** and was NOT accessed for any diagnostic below. All loss-scale and gradient-norm measurements come strictly from `train` (`491,506` cells), `val` (`39,290` cells), and Task 17/18 reports.
 
 ---

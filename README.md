@@ -28,6 +28,8 @@ The project spans four completed foundation/prototype milestones (**M1–M4**), 
 - [reports/architecture/aerotwin_unified_architecture.md](reports/architecture/aerotwin_unified_architecture.md) — Synchronized unified platform architecture
 - [reports/architecture/requirements_traceability.md](reports/architecture/requirements_traceability.md) — Evidence-based requirements traceability matrix
 - [reports/project/aerotwin_master_progress_report.md](reports/project/aerotwin_master_progress_report.md) — Master progress report, test evidence, limitations, and M5 scope
+- [final_paper/revised/final_scientific_audit_revised.md](final_paper/revised/final_scientific_audit_revised.md) — Revised pre-submission scientific audit, correction log, manuscript, and Excel workbook
+- [reports/phase_b2/phase_b2_p6_full_training_report.md](reports/phase_b2/phase_b2_p6_full_training_report.md) — Stage 2 / Phase B / Phase B.2 P6 full training and ablation reports
 
 ## Repository Structure
 

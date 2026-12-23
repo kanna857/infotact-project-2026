@@ -1,6 +1,6 @@
 # AeroTwin M2 — Thermal Analytical Benchmark & SymPy Verification Methodology
 
-**Module:** `src/thermal/evaluation/analytical_reference.py` & `src/thermal/data/synthetic_benchmarks.py`  
+**Module:** `src/thermal/evaluation/analytical_reference.py` & `src/thermal/data/synthetic_benchmarks.py`
 **Verification Engine:** Independent `SymPy 1.14.0` symbolic calculus (`float64` NumPy lambdification; zero PyTorch autograd used in the reference oracle).
 
 ---

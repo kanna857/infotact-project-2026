@@ -1,6 +1,6 @@
 # AeroTwin M5 — Manufactured Solution Methodology for Aero-Thermal Coupling
 
-**Module:** `src/coupling/manufactured_solutions.py`  
+**Module:** `src/coupling/manufactured_solutions.py`
 **Verification Engine:** Independent `SymPy` symbolic calculus (`float64` NumPy lambdification; zero PyTorch autograd used inside any reference oracle).
 
 ---

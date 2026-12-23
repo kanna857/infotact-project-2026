@@ -1,7 +1,7 @@
 # AeroTwin — Verification Task 5: Discrete Residual and Conservation Audit
 
-**Project Root:** `INFOTECH`  
-**Audit Date:** December 10, 2026  
+**Project Root:** `INFOTECH`
+**Audit Date:** December 10, 2026
 **Audit Scope:** Read-only investigation of Fluent `16.2.0` native convergence history, finite-volume field availability, cell-wise conservation residuals, and global boundary balances for the NACA 0012 baseline (`Mach = 0.3`, `AoA = 10°`, `c = 0.435 m`).
 
 ---
@@ -114,6 +114,7 @@ Because `.dat` does not export interior face state variables, spatial gradients,
 Because all boundary zones (`12`, `13`, `14`) store native face values in `.dat`, **global integral conservation can be tested almost free of interior reconstruction error**:
 
 ### 6.1 Global Mass & Energy Conservation
+
 | Zone | Faces | Mass Flux Sum [`kg/(s·m)`] | Energy / Heat Flux Check [`W/m`] | Verification Result |
 |---|---:|---:|---:|---|
 | Wall Zone `12` (Extrados) | `678` | `0.0000` (`abs_sum = 0.0`) | `SV_HEAT_FLUX` = `+6.226e-11` (`abs_sum = 2.365e-09`) | **Exact Impermeable & Adiabatic Wall** |
