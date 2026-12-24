@@ -23,6 +23,7 @@ The project spans four completed foundation/prototype milestones (**M1–M4**), 
 ## Core Research & Architecture Documents
 
 - [problem_statement.md](problem_statement.md) — Background, problem definition, challenges, and expected outcomes
+- [docs/aerotwin_research_proposal.md](docs/aerotwin_research_proposal.md) — Synchronized AeroTwin research overview, modules, governing physics, limitations, and future work
 - [research_objectives.md](research_objectives.md) — Primary/specific objectives, research questions, and contributions
 - [project_scope.md](project_scope.md) — Original physical configuration, variables, phases, and success criteria
 - [reports/architecture/aerotwin_unified_architecture.md](reports/architecture/aerotwin_unified_architecture.md) — Synchronized unified platform architecture
