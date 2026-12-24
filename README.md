@@ -48,11 +48,12 @@ The project spans four completed foundation/prototype milestones (**M1–M4**), 
 │   ├── metadata/
 │   └── processed/
 ├── notebooks/                         # Dataset inspection, extraction, and EDA notebooks
-├── scripts/                           # M3 geometry runner, Task 17 pilot, Task 18 eval, Task 19 suite
+├── scripts/                           # M3 geometry runner, Task 17/18/19, packaging, & phase_b2/ training/audit scripts
 ├── src/
 │   ├── data/                          # Fluent .cas/.dat reader, Tier 1 spatial split, leakage checks
 │   ├── physics/                       # 2D compressible RANS, thermodynamics, Sutherland, SA closure, BCs
 │   ├── models/                        # Stage1BaselinePINN and Stage1PINNLoss
+│   ├── coupling/                      # M5: Aero-thermal fluid-solid interface continuity & SymPy MMS verification
 │   ├── training/                      # Config, stratified samplers, safeguards, pilot & Task 19 runners
 │   ├── evaluation/                    # Frozen checkpoint evaluator (pilot_validation.py)
 │   ├── visualization/                 # NACA 0012 triangulation & EDA plotting
@@ -60,10 +61,11 @@ The project spans four completed foundation/prototype milestones (**M1–M4**), 
 │   └── geometry/                      # M3: Multi-format mesh I/O, validation, transforms, zones, collocation
 ├── backend/                           # M4: Read-only FastAPI backend (app/ & tests/)
 ├── frontend/                          # M4: React + TypeScript + Three.js + Recharts dashboard (src/ & tests/)
-├── docs/                              # Verification reports, EDA reports, architecture docs
-├── reports/                           # Milestone reports (task18, thermal, geometry, dashboard, architecture, project)
-├── results/                           # Experiment logs, figures, metrics, checkpoints (task17/18/19, m2, geometry)
-└── tests/                             # Automated pytest suites (physics, mms, data, models, training, evaluation, thermal, geometry)
+├── docs/                              # Verification reports, EDA reports, architecture & research proposal docs
+├── final_paper/                       # Pre-revision manuscript/workbook baseline & revised/ submission-audit package
+├── reports/                           # Milestone reports (task18, thermal, geometry, dashboard, coupling, aerodynamics, phase_b2, project)
+├── results/                           # Experiment logs, figures, metrics (task17/18/19, m2, m6, stage2, stage3, phase_b2)
+└── tests/                             # Automated pytest suites (physics, coupling, mms, data, models, training, evaluation, thermal, geometry)
 ```
 
 ## Baseline Aerodynamic Dataset & Operating Conditions
