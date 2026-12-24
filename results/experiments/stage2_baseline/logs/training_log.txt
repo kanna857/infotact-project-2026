@@ -1,0 +1,73 @@
+2026-12-22 21:00:42 | INFO    | === AeroTwin Stage 2: Baseline Aerodynamic MLP Training ===
+2026-12-22 21:00:42 | INFO    | Device: cpu | PyTorch: 2.10.0+cpu | Seed: 42 | Threads: 4
+2026-12-22 21:00:42 | INFO    | Loading PINN CSV: C:\Users\dhanu\OneDrive\Desktop\dataset area\AeroTwin_Complete_Dataset\datasets\processed\naca0012_pinn_dataset.csv
+2026-12-22 21:00:54 | INFO    | Dataset verified: shape=(593208, 15), NaN=0, Inf=0
+2026-12-22 21:00:54 | INFO    |   Range x_star : [-142.694306, 149.817030] (mean=7.210953, std=26.292293)
+2026-12-22 21:00:54 | INFO    |   Range y_star : [-142.780686, 143.918702] (mean=1.369406, std=15.921739)
+2026-12-22 21:00:54 | INFO    |   Range u_star : [-0.671592, 2.075132] (mean=0.794910, std=0.335334)
+2026-12-22 21:00:54 | INFO    |   Range v_star : [-0.116228, 2.606886] (mean=0.135881, std=0.234675)
+2026-12-22 21:00:55 | INFO    |   Range Cp     : [-7.120789, 1.023510] (mean=-0.152688, std=0.790790)
+2026-12-22 21:00:55 | INFO    | Spatial 6x12 polar block split verified (0 block overlap; 48 train / 12 val / 12 test blocks):
+2026-12-22 21:00:55 | INFO    |   Ring 0 [0.00,  0.35)c | tr= 69,099 va=26,227 te=12,297 | val=[[-30, 0], [120, 150]] test=[[30, 60], [-150, -120]]
+2026-12-22 21:00:55 | INFO    |   Ring 1 [0.35,  0.52)c | tr=132,931 va=28,832 te= 1,380 | val=[[30, 60], [-180, -150]] test=[[90, 120], [-90, -60]]
+2026-12-22 21:00:55 | INFO    |   Ring 2 [0.52,  0.70)c | tr= 37,965 va=14,427 te= 1,842 | val=[[150, 180], [-30, 0]] test=[[-150, -120], [30, 60]]
+2026-12-22 21:00:55 | INFO    |   Ring 3 [0.70,  2.00)c | tr= 54,489 va= 4,980 te= 9,061 | val=[[-90, -60], [90, 120]] test=[[-30, 0], [150, 180]]
+2026-12-22 21:00:55 | INFO    |   Ring 4 [2.00, 15.00)c | tr= 33,641 va=10,148 te=53,722 | val=[[-90, -60], [90, 120]] test=[[0, 30], [-180, -150]]
+2026-12-22 21:00:55 | INFO    |   Ring 5 [15.00,   inf)c | tr= 88,949 va= 7,134 te= 6,084 | val=[[60, 90], [-150, -120]] test=[[120, 150], [-60, -30]]
+2026-12-22 21:00:55 | INFO    | Split totals: Train=417,074 (70.31%), Val=91,748 (15.47%), Test=84,386 (14.23%)
+2026-12-22 21:01:00 | INFO    | Saved spatial split map: C:\Users\dhanu\OneDrive\Desktop\dataset area\outputs\baseline\figures\spatial_split_map.png
+2026-12-22 21:01:02 | INFO    | Model: BaselineAeroMLP (2 -> [128]x6 Tanh -> 3), trainable params = 83,331
+2026-12-22 21:01:09 | INFO    | Starting full training: epochs=80, batch_size=4096, init_lr=0.001
+2026-12-22 21:01:14 | INFO    | Epoch   1/80 | train_mse=0.633662 | val_mse=1.172136 | lr=1.00e-03 | 5.33s *BEST*
+2026-12-22 21:01:19 | INFO    | Epoch   2/80 | train_mse=0.391426 | val_mse=0.966054 | lr=1.00e-03 | 4.89s *BEST*
+2026-12-22 21:01:24 | INFO    | Epoch   3/80 | train_mse=0.299979 | val_mse=0.946699 | lr=1.00e-03 | 5.04s *BEST*
+2026-12-22 21:01:29 | INFO    | Epoch   4/80 | train_mse=0.267725 | val_mse=0.901991 | lr=1.00e-03 | 5.05s *BEST*
+2026-12-22 21:01:34 | INFO    | Epoch   5/80 | train_mse=0.249544 | val_mse=0.792198 | lr=1.00e-03 | 5.04s *BEST*
+2026-12-22 21:01:43 | INFO    | Epoch   6/80 | train_mse=0.236951 | val_mse=0.720619 | lr=1.00e-03 | 8.36s *BEST*
+2026-12-22 21:01:57 | INFO    | Epoch   9/80 | train_mse=0.217389 | val_mse=0.698926 | lr=1.00e-03 | 4.79s *BEST*
+2026-12-22 21:02:05 | INFO    | Epoch  10/80 | train_mse=0.218276 | val_mse=0.669298 | lr=1.00e-03 | 8.34s *BEST*
+2026-12-22 21:02:32 | INFO    | Epoch  15/80 | train_mse=0.210107 | val_mse=0.608766 | lr=1.00e-03 | 4.83s *BEST*
+2026-12-22 21:02:38 | INFO    | Epoch  16/80 | train_mse=0.208861 | val_mse=0.593649 | lr=1.00e-03 | 5.74s *BEST*
+2026-12-22 21:02:59 | INFO    | Epoch  20/80 | train_mse=0.213466 | val_mse=0.640299 | lr=1.00e-03 | 4.57s
+2026-12-22 21:03:11 | INFO    | Epoch  22/80 | train_mse=0.202614 | val_mse=0.519651 | lr=1.00e-03 | 7.51s *BEST*
+2026-12-22 21:03:27 | INFO    | Epoch  25/80 | train_mse=0.202094 | val_mse=0.550634 | lr=1.00e-03 | 5.73s
+2026-12-22 21:03:56 | INFO    | Epoch  30/80 | train_mse=0.202744 | val_mse=0.535134 | lr=1.00e-03 | 5.03s
+2026-12-22 21:04:06 | INFO    | Epoch  32/80 | train_mse=0.198563 | val_mse=0.472402 | lr=1.00e-03 | 5.24s *BEST*
+2026-12-22 21:04:23 | INFO    | Epoch  35/80 | train_mse=0.205244 | val_mse=0.516978 | lr=1.00e-03 | 4.99s
+2026-12-22 21:04:46 | INFO    | Epoch  39/80 | train_mse=0.214577 | val_mse=0.796324 | lr=1.00e-03 -> lr_next=5.00e-04 | 7.99s
+2026-12-22 21:04:52 | INFO    | Epoch  40/80 | train_mse=0.185267 | val_mse=0.574076 | lr=5.00e-04 | 5.37s
+2026-12-22 21:05:21 | INFO    | Epoch  45/80 | train_mse=0.186497 | val_mse=0.568097 | lr=5.00e-04 | 5.14s
+2026-12-22 21:05:26 | INFO    | Epoch  46/80 | train_mse=0.183588 | val_mse=0.494013 | lr=5.00e-04 -> lr_next=2.50e-04 | 5.05s
+2026-12-22 21:05:36 | INFO    | Epoch  48/80 | train_mse=0.169758 | val_mse=0.458318 | lr=2.50e-04 | 5.06s *BEST*
+2026-12-22 21:05:50 | INFO    | Epoch  50/80 | train_mse=0.167620 | val_mse=0.449231 | lr=2.50e-04 | 6.28s
+2026-12-22 21:06:01 | INFO    | Epoch  52/80 | train_mse=0.164613 | val_mse=0.427757 | lr=2.50e-04 | 5.51s *BEST*
+2026-12-22 21:06:11 | INFO    | Epoch  54/80 | train_mse=0.165758 | val_mse=0.413334 | lr=2.50e-04 | 4.98s *BEST*
+2026-12-22 21:06:18 | INFO    | Epoch  55/80 | train_mse=0.159542 | val_mse=0.398350 | lr=2.50e-04 | 7.23s *BEST*
+2026-12-22 21:06:34 | INFO    | Epoch  58/80 | train_mse=0.159742 | val_mse=0.375433 | lr=2.50e-04 | 5.34s *BEST*
+2026-12-22 21:06:47 | INFO    | Epoch  60/80 | train_mse=0.166997 | val_mse=0.414499 | lr=2.50e-04 | 8.29s
+2026-12-22 21:07:14 | INFO    | Epoch  65/80 | train_mse=0.162189 | val_mse=0.374883 | lr=2.50e-04 | 5.74s
+2026-12-22 21:07:20 | INFO    | Epoch  66/80 | train_mse=0.156531 | val_mse=0.365866 | lr=2.50e-04 | 6.32s *BEST*
+2026-12-22 21:07:41 | INFO    | Epoch  70/80 | train_mse=0.166390 | val_mse=0.381536 | lr=2.50e-04 | 5.09s
+2026-12-22 21:08:10 | INFO    | Epoch  75/80 | train_mse=0.152919 | val_mse=0.359415 | lr=2.50e-04 | 5.07s
+2026-12-22 21:08:16 | INFO    | Epoch  76/80 | train_mse=0.163490 | val_mse=0.370853 | lr=2.50e-04 -> lr_next=1.25e-04 | 6.92s
+2026-12-22 21:08:27 | INFO    | Epoch  78/80 | train_mse=0.145312 | val_mse=0.351668 | lr=1.25e-04 | 5.03s *BEST*
+2026-12-22 21:08:37 | INFO    | Epoch  80/80 | train_mse=0.147477 | val_mse=0.329466 | lr=1.25e-04 | 5.11s *BEST*
+2026-12-22 21:08:37 | INFO    | Saved training history (80 epochs): C:\Users\dhanu\OneDrive\Desktop\dataset area\outputs\baseline\metrics\training_history.csv
+2026-12-22 21:08:37 | INFO    | Best validation checkpoint: epoch=80, val_mse_scaled=0.329466
+2026-12-22 21:08:37 | INFO    | Loaded best checkpoint from epoch 80 for evaluation.
+2026-12-22 21:08:39 | INFO    | Saved test metrics: C:\Users\dhanu\OneDrive\Desktop\dataset area\outputs\baseline\metrics\test_metrics.json
+2026-12-22 21:08:39 | INFO    | --- TRAIN METRICS (physical non-dimensional units) ---
+2026-12-22 21:08:39 | INFO    |   u_star : MAE=0.036098 | RMSE=0.098003 | RelL2=0.114877 | R2=0.912897 | MaxErr=1.177715
+2026-12-22 21:08:39 | INFO    |   v_star : MAE=0.024734 | RMSE=0.130785 | RelL2=0.503933 | R2=0.670069 | MaxErr=1.534475
+2026-12-22 21:08:39 | INFO    |   Cp     : MAE=0.018424 | RMSE=0.069416 | RelL2=0.078180 | R2=0.993558 | MaxErr=1.766522
+2026-12-22 21:08:39 | INFO    | --- VAL METRICS (physical non-dimensional units) ---
+2026-12-22 21:08:39 | INFO    |   u_star : MAE=0.064124 | RMSE=0.119905 | RelL2=0.148928 | R2=0.918411 | MaxErr=0.609442
+2026-12-22 21:08:39 | INFO    |   v_star : MAE=0.078534 | RMSE=0.207576 | RelL2=0.541433 | R2=0.617400 | MaxErr=1.205267
+2026-12-22 21:08:39 | INFO    |   Cp     : MAE=0.076262 | RMSE=0.141837 | RelL2=0.184053 | R2=0.965900 | MaxErr=0.607738
+2026-12-22 21:08:39 | INFO    | --- TEST METRICS (physical non-dimensional units) ---
+2026-12-22 21:08:39 | INFO    |   u_star : MAE=0.018271 | RMSE=0.037156 | RelL2=0.038518 | R2=0.905085 | MaxErr=0.404412
+2026-12-22 21:08:39 | INFO    |   v_star : MAE=0.006645 | RMSE=0.010603 | RelL2=0.068113 | R2=0.978223 | MaxErr=0.127038
+2026-12-22 21:08:39 | INFO    |   Cp     : MAE=0.010849 | RMSE=0.020411 | RelL2=0.153127 | R2=0.976349 | MaxErr=0.392241
+2026-12-22 21:08:55 | INFO    | All figures generated successfully.
+2026-12-22 21:08:55 | INFO    | Saved report: C:\Users\dhanu\OneDrive\Desktop\dataset area\reports\baseline_training_report.md
+2026-12-22 21:08:55 | INFO    | === Stage 2 Baseline Complete in 492.89 s ===

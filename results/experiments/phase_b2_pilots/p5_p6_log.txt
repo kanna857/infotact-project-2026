@@ -1,0 +1,25 @@
+2026-12-23 10:04:24 | INFO    | === AeroTwin Phase B.2: P5 & P6 Controlled Pilots ===
+2026-12-23 10:04:41 | INFO    | Split verified: Tr=417,074, Va=91,748, Te=84,386, R4_all=53,722, R4_wake=49,502
+2026-12-23 10:04:56 | INFO    | 
+================ EXPERIMENT: P5_combined_no_fourier (freqs=None, params=83,460) ================
+2026-12-23 10:05:03 | INFO    |   [P5_combined_no_fourier] ep  1/20 w=0e+00 | tr=0.7831 va=1.2727 | c=0.00e+00 xm=0.00e+00 ym=0.00e+00 en=0.00e+00 | wns=1.04e-01 gn=5.25 (max=46.48) min_p=6.50 | 6.9s
+2026-12-23 10:05:57 | INFO    |   [P5_combined_no_fourier] ep  8/20 w=0e+00 | tr=0.2833 va=0.8146 | c=0.00e+00 xm=0.00e+00 ym=0.00e+00 en=0.00e+00 | wns=5.93e-02 gn=5.92 (max=10.83) min_p=5.36 | 7.1s
+2026-12-23 10:06:13 | INFO    |   [P5_combined_no_fourier] ep  9/20 w=1e-05 | tr=0.2982 va=0.8265 | c=1.45e+00 xm=8.20e-01 ym=9.38e+00 en=1.41e+00 | wns=8.33e-02 gn=5.84 (max=20.82) min_p=5.20 | 16.8s
+2026-12-23 10:06:38 | INFO    |   [P5_combined_no_fourier] ep 12/20 w=1e-05 | tr=0.2448 va=0.8052 | c=1.64e+00 xm=7.75e-01 ym=1.11e+01 en=1.59e+00 | wns=4.77e-02 gn=3.20 (max=7.42) min_p=5.33 | 7.7s
+2026-12-23 10:06:51 | INFO    |   [P5_combined_no_fourier] ep 13/20 w=5e-04 | tr=0.2459 va=0.8168 | c=1.55e+00 xm=7.97e-01 ym=1.05e+01 en=1.50e+00 | wns=5.15e-02 gn=3.37 (max=7.88) min_p=5.32 | 13.3s
+2026-12-23 10:07:54 | INFO    |   [P5_combined_no_fourier] ep 16/20 w=5e-04 | tr=0.2421 va=0.7143 | c=1.65e+00 xm=8.96e-01 ym=1.13e+01 en=1.60e+00 | wns=5.08e-02 gn=4.86 (max=10.32) min_p=5.29 | 23.6s
+2026-12-23 10:08:17 | INFO    |   [P5_combined_no_fourier] ep 17/20 w=2e-03 | tr=0.2375 va=0.7306 | c=1.38e+00 xm=8.11e-01 ym=1.02e+01 en=1.34e+00 | wns=4.81e-02 gn=2.85 (max=7.55) min_p=5.34 | 23.5s
+2026-12-23 10:09:06 | INFO    |   [P5_combined_no_fourier] ep 20/20 w=2e-03 | tr=0.2317 va=0.8182 | c=9.99e-01 xm=7.77e-01 ym=9.38e+00 en=9.47e-01 | wns=5.00e-02 gn=4.11 (max=8.74) min_p=5.40 | 13.8s
+2026-12-23 10:09:16 | INFO    |   DONE P5_combined_no_fourier (259.6s) | stable=True best_ep=18 | TEST R2 u*=-0.0046 v*=0.7653 Cp=-0.3178 | VAL Cp R2=0.3697 | R4_wake Cp R2=-20.0912 | LE Cp=[-4.73,0.38] R2=0.8632 | wall |u*|=0.1915 (med=0.1488, max=0.6935) | R_cont med=4.77e-02 p95=8.84e+00
+2026-12-23 10:09:16 | INFO    | 
+================ EXPERIMENT: P6_low_freq_fourier (freqs=(0.5, 1.0), params=84,484) ================
+2026-12-23 10:09:25 | INFO    |   [P6_low_freq_fourier] ep  1/20 w=0e+00 | tr=0.7483 va=1.5220 | c=0.00e+00 xm=0.00e+00 ym=0.00e+00 en=0.00e+00 | wns=1.39e-01 gn=5.33 (max=41.04) min_p=6.44 | 9.2s
+2026-12-23 10:10:10 | INFO    |   [P6_low_freq_fourier] ep  8/20 w=0e+00 | tr=0.2668 va=0.6957 | c=0.00e+00 xm=0.00e+00 ym=0.00e+00 en=0.00e+00 | wns=6.29e-02 gn=5.92 (max=12.60) min_p=5.27 | 4.3s
+2026-12-23 10:10:29 | INFO    |   [P6_low_freq_fourier] ep  9/20 w=1e-05 | tr=0.3031 va=0.7774 | c=1.58e+00 xm=1.32e+00 ym=8.68e+00 en=1.56e+00 | wns=1.10e-01 gn=7.13 (max=27.53) min_p=5.26 | 18.8s
+2026-12-23 10:11:16 | INFO    |   [P6_low_freq_fourier] ep 12/20 w=1e-05 | tr=0.2217 va=0.6203 | c=1.76e+00 xm=1.86e+00 ym=1.01e+01 en=1.73e+00 | wns=4.76e-02 gn=4.07 (max=10.88) min_p=5.25 | 15.5s
+2026-12-23 10:12:01 | INFO    |   [P6_low_freq_fourier] ep 13/20 w=5e-04 | tr=0.2274 va=0.6951 | c=1.70e+00 xm=1.89e+00 ym=9.30e+00 en=1.68e+00 | wns=5.56e-02 gn=6.33 (max=10.39) min_p=5.24 | 44.6s
+2026-12-23 10:13:03 | INFO    |   [P6_low_freq_fourier] ep 16/20 w=5e-04 | tr=0.2169 va=0.5726 | c=1.92e+00 xm=2.09e+00 ym=9.58e+00 en=1.89e+00 | wns=4.93e-02 gn=4.76 (max=9.36) min_p=5.20 | 21.1s
+2026-12-23 10:13:33 | INFO    |   [P6_low_freq_fourier] ep 17/20 w=2e-03 | tr=0.2203 va=0.6680 | c=1.71e+00 xm=1.78e+00 ym=8.16e+00 en=1.68e+00 | wns=5.12e-02 gn=5.18 (max=11.44) min_p=5.22 | 29.5s
+2026-12-23 10:14:43 | INFO    |   [P6_low_freq_fourier] ep 20/20 w=2e-03 | tr=0.2090 va=0.7043 | c=1.10e+00 xm=2.04e+00 ym=6.77e+00 en=1.07e+00 | wns=5.14e-02 gn=6.80 (max=11.71) min_p=5.35 | 23.7s
+2026-12-23 10:15:02 | INFO    |   DONE P6_low_freq_fourier (346.5s) | stable=True best_ep=18 | TEST R2 u*=0.1744 v*=0.8456 Cp=0.7293 | VAL Cp R2=0.6180 | R4_wake Cp R2=-181.5369 | LE Cp=[-4.74,0.54] R2=0.8812 | wall |u*|=0.1724 (med=0.1483, max=0.7596) | R_cont med=6.77e-02 p95=9.84e+00
+2026-12-23 10:15:07 | INFO    | === P5/P6 Controlled Pilots Complete! Best=P6_low_freq_fourier | GO=True ===

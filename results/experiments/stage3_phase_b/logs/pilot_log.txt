@@ -1,0 +1,28 @@
+2026-12-22 21:20:44 | INFO    | === AeroTwin Stage 3 Phase B: Upgraded Surrogate + Stability Pilot ===
+2026-12-22 21:20:55 | INFO    | Stage 2 split verified: Train=417,074, Val=91,748, Test=84,386
+2026-12-22 21:20:56 | INFO    | Boundaries verified: wall=1356, ff_inflow=1776, ff_outflow=1082, inflow_u.n=[-102.02, -0.43]
+2026-12-22 21:20:59 | INFO    | Training frozen mu_t* surrogate (3 -> [96]x4 Tanh -> 1, target=log10(1+mu_t*)) strictly on TRAIN split ...
+2026-12-22 21:21:01 | INFO    |   [mu_t surr] ep  1/45 | tr=0.58231 | va=0.18144
+2026-12-22 21:21:21 | INFO    |   [mu_t surr] ep 10/45 | tr=0.09786 | va=0.07168
+2026-12-22 21:21:39 | INFO    |   [mu_t surr] ep 20/45 | tr=0.06131 | va=0.03096
+2026-12-22 21:21:55 | INFO    |   [mu_t surr] ep 30/45 | tr=0.02250 | va=0.01831
+2026-12-22 21:22:09 | INFO    |   [mu_t surr] ep 40/45 | tr=0.02007 | va=0.01481
+2026-12-22 21:22:17 | INFO    |   [mu_t surr] ep 45/45 | tr=0.01624 | va=0.01434
+2026-12-22 21:22:19 | INFO    |   [mu_t surr] TRAIN | log10(1+mu_t*) R2=0.9893 RMSE=0.0733 | mu_eff* R2=0.9774 relL2=0.1283
+2026-12-22 21:22:19 | INFO    |   [mu_t surr] VAL   | log10(1+mu_t*) R2=0.9813 RMSE=0.0830 | mu_eff* R2=0.9074 relL2=0.1961
+2026-12-22 21:22:19 | INFO    |   [mu_t surr] TEST  | log10(1+mu_t*) R2=0.8150 RMSE=0.2736 | mu_eff* R2=0.5699 relL2=0.5398
+2026-12-22 21:22:21 | INFO    | diff_wall_dist vs SV_WALL_DIST (5,000 cells): median_err=2.047e-05 c, p99_err=5.076e-04 c
+2026-12-22 21:22:22 | INFO    | Running Phase B stability pilot: 6 WARM + 6 RANS epochs (40 steps/ep, bs_col=1024) ...
+2026-12-22 21:22:25 | INFO    | [WARM] ep  1/12 | tr_data=183.7513 va_data=8.9097 | eos=2.21e-01 cont=0.00e+00 xmom=0.00e+00 ymom=0.00e+00 ener=0.00e+00 | w_ns=2.92e-01 w_ad=6.43e-01 ff=1.16e+02 | gn=5774.68 | min(r,p,T)=(0.385,5.10,0.045) | 3.27s
+2026-12-22 21:22:28 | INFO    | [WARM] ep  2/12 | tr_data=6.6991 va_data=2.6059 | eos=7.60e-03 cont=0.00e+00 xmom=0.00e+00 ymom=0.00e+00 ener=0.00e+00 | w_ns=1.91e-01 w_ad=2.71e-02 ff=6.82e+00 | gn=1277.54 | min(r,p,T)=(0.737,6.30,0.753) | 3.05s
+2026-12-22 21:22:31 | INFO    | [WARM] ep  3/12 | tr_data=4.4555 va_data=2.2331 | eos=7.33e-03 cont=0.00e+00 xmom=0.00e+00 ymom=0.00e+00 ener=0.00e+00 | w_ns=2.08e-01 w_ad=1.40e-02 ff=3.09e+00 | gn=998.86 | min(r,p,T)=(0.701,6.63,0.835) | 3.00s
+2026-12-22 21:22:34 | INFO    | [WARM] ep  4/12 | tr_data=2.7000 va_data=2.8122 | eos=2.07e-03 cont=0.00e+00 xmom=0.00e+00 ymom=0.00e+00 ener=0.00e+00 | w_ns=2.12e-01 w_ad=7.94e-03 ff=1.44e+00 | gn=756.96 | min(r,p,T)=(0.806,6.79,0.862) | 2.98s
+2026-12-22 21:22:37 | INFO    | [WARM] ep  5/12 | tr_data=2.1635 va_data=2.8545 | eos=1.35e-03 cont=0.00e+00 xmom=0.00e+00 ymom=0.00e+00 ener=0.00e+00 | w_ns=2.10e-01 w_ad=7.13e-03 ff=7.15e-01 | gn=637.92 | min(r,p,T)=(0.836,6.80,0.895) | 3.00s
+2026-12-22 21:22:40 | INFO    | [WARM] ep  6/12 | tr_data=1.9527 va_data=2.2391 | eos=1.07e-03 cont=0.00e+00 xmom=0.00e+00 ymom=0.00e+00 ener=0.00e+00 | w_ns=2.06e-01 w_ad=6.59e-03 ff=5.32e-01 | gn=571.67 | min(r,p,T)=(0.842,6.82,0.897) | 3.00s
+2026-12-22 21:24:03 | INFO    | [RANS] ep  7/12 | tr_data=2.4875 va_data=3.1038 | eos=1.48e-03 cont=3.21e-01 xmom=1.09e+00 ymom=9.20e-01 ener=3.32e-01 | w_ns=2.08e-01 w_ad=1.08e-02 ff=1.88e+00 | gn=641.32 | min(r,p,T)=(0.842,6.84,0.840) | 82.98s
+2026-12-22 21:25:41 | INFO    | [RANS] ep  8/12 | tr_data=1.9926 va_data=2.0385 | eos=3.13e-03 cont=2.32e-01 xmom=7.90e-01 ymom=8.12e-01 ener=2.43e-01 | w_ns=2.07e-01 w_ad=1.09e-02 ff=1.29e+00 | gn=468.98 | min(r,p,T)=(0.781,6.95,0.850) | 98.20s
+2026-12-22 21:27:11 | INFO    | [RANS] ep  9/12 | tr_data=2.3108 va_data=3.3577 | eos=2.00e-03 cont=2.00e-01 xmom=6.36e-01 ymom=6.94e-01 ener=2.09e-01 | w_ns=2.05e-01 w_ad=8.76e-03 ff=1.12e+00 | gn=565.57 | min(r,p,T)=(0.815,7.05,0.864) | 89.46s
+2026-12-22 21:28:29 | INFO    | [RANS] ep 10/12 | tr_data=1.9971 va_data=1.3111 | eos=3.35e-03 cont=1.68e-01 xmom=5.94e-01 ymom=6.41e-01 ener=1.76e-01 | w_ns=2.05e-01 w_ad=9.90e-03 ff=1.03e+00 | gn=512.43 | min(r,p,T)=(0.771,7.05,0.866) | 78.55s
+2026-12-22 21:29:44 | INFO    | [RANS] ep 11/12 | tr_data=2.4335 va_data=3.7454 | eos=4.53e-03 cont=1.58e-01 xmom=5.73e-01 ymom=7.17e-01 ener=1.66e-01 | w_ns=1.93e-01 w_ad=1.50e-02 ff=1.42e+00 | gn=465.98 | min(r,p,T)=(0.750,6.99,0.783) | 74.67s
+2026-12-22 21:31:00 | INFO    | [RANS] ep 12/12 | tr_data=2.1447 va_data=1.5614 | eos=1.59e-03 cont=1.50e-01 xmom=4.83e-01 ymom=6.79e-01 ener=1.55e-01 | w_ns=2.07e-01 w_ad=1.96e-02 ff=1.22e+00 | gn=484.81 | min(r,p,T)=(0.804,6.99,0.813) | 76.32s
+2026-12-22 21:31:00 | INFO    | === Pilot V2 PASSED cleanly in 616.31 s ===

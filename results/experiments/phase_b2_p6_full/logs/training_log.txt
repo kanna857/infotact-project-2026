@@ -1,0 +1,28 @@
+2026-12-23 11:22:31 | INFO    | === AeroTwin — Full Phase B.2 Training (P6_low_freq_fourier, 80 epochs) ===
+2026-12-23 11:22:31 | INFO    | Seed=42 | PyTorch=2.10.0+cpu | Threads=4 | CUDA=False
+2026-12-23 11:22:49 | INFO    | Stage 2 split verified: Tr=417,074, Va=91,748 (Va_R4=10,148, Va_LE=28,728), Te=84,386 (Te_R4=53,722, Te_R4_wake=49,502)
+2026-12-23 11:23:00 | INFO    | Precomputed frozen mu_t* bank (60,000 pts) in 9.04s | finite=True
+2026-12-23 11:23:07 | INFO    | Precomputed frozen mu_t* bank (20,000 pts) in 6.13s | finite=True
+2026-12-23 11:23:13 | INFO    | Model: FourierAeroMLP freqs=(0.5, 1.0), 10->[128]x6 Tanh->4 + alg EOS, params=84,484
+2026-12-23 11:23:21 | INFO    | [WARM     ] ep  1/80 | tr=0.7131 va=1.3913 vaCpR2=-0.9135 | vaR4Cp=0.1292 wall=0.2880 | c=0.00e+00 ym=0.00e+00 | gn=4.76 lr=1.0e-03 min_p=6.40 | 8.4s
+2026-12-23 11:24:04 | INFO    | [WARM     ] ep  5/80 | tr=0.2930 va=0.6798 vaCpR2=0.4090 | vaR4Cp=0.0542 wall=0.2214 | c=0.00e+00 ym=0.00e+00 | gn=6.11 lr=1.0e-03 min_p=5.36 | 8.3s
+2026-12-23 11:24:43 | INFO    | [WARM     ] ep 10/80 | tr=0.2343 va=0.5018 vaCpR2=0.6564 | vaR4Cp=0.0326 wall=0.3664 | c=0.00e+00 ym=0.00e+00 | gn=6.92 lr=1.0e-03 min_p=5.13 | 7.1s
+2026-12-23 11:25:44 | INFO    | [WARM     ] ep 15/80 | tr=0.2414 va=0.6611 vaCpR2=0.5411 | vaR4Cp=0.0601 wall=0.1577 | c=0.00e+00 ym=0.00e+00 | gn=7.64 lr=1.0e-03 min_p=5.06 | 7.2s
+2026-12-23 11:26:21 | INFO    | [WARM     ] ep 20/80 | tr=0.2084 va=0.5390 vaCpR2=0.7418 | vaR4Cp=0.0333 wall=0.1771 | c=0.00e+00 ym=0.00e+00 | gn=7.38 lr=5.0e-04 min_p=5.12 | 6.5s
+2026-12-23 11:26:21 | INFO    | --- Entering RANS stage (ep 21): fresh Adam lr=5e-4, curriculum 1e-5 -> 5e-4 -> 2e-3 ---
+2026-12-23 11:27:28 | INFO    | [RANS_1e-5] ep 21/80 | tr=0.2533 va=0.5737 vaCpR2=0.6162 | vaR4Cp=0.0397 wall=0.1670 | c=2.59e+00 ym=8.90e+00 | gn=7.26 lr=5.0e-04 min_p=4.95 | 66.8s *BEST*
+2026-12-23 11:28:01 | INFO    | [RANS_1e-5] ep 22/80 | tr=0.2009 va=0.4929 vaCpR2=0.7841 | vaR4Cp=0.0336 wall=0.1816 | c=2.61e+00 ym=9.95e+00 | gn=5.57 lr=5.0e-04 min_p=5.18 | 33.0s *BEST*
+2026-12-23 11:29:54 | INFO    | [RANS_1e-5] ep 25/80 | tr=0.2194 va=0.4701 vaCpR2=0.8211 | vaR4Cp=0.0641 wall=0.3136 | c=2.66e+00 ym=8.54e+00 | gn=13.10 lr=5.0e-04 min_p=5.01 | 37.9s *BEST*
+2026-12-23 11:32:38 | INFO    | [RANS_1e-5] ep 30/80 | tr=0.1965 va=0.5901 vaCpR2=0.6837 | vaR4Cp=0.0701 wall=0.1625 | c=2.96e+00 ym=8.74e+00 | gn=12.17 lr=5.0e-04 min_p=5.05 | 40.7s
+2026-12-23 11:33:56 | INFO    | [RANS_1e-5] ep 32/80 | tr=0.1937 va=0.4434 vaCpR2=0.8349 | vaR4Cp=0.0395 wall=0.1879 | c=3.05e+00 ym=8.57e+00 | gn=11.79 lr=5.0e-04 min_p=5.03 | 33.3s *BEST*
+2026-12-23 11:35:42 | INFO    | [RANS_1e-5] ep 35/80 | tr=0.2009 va=0.5235 vaCpR2=0.8180 | vaR4Cp=0.0781 wall=0.2214 | c=3.04e+00 ym=8.02e+00 | gn=13.52 lr=5.0e-04 min_p=5.08 | 44.9s
+2026-12-23 11:36:29 | INFO    | [RANS_5e-4] ep 36/80 | tr=0.2020 va=0.5821 vaCpR2=0.7050 | vaR4Cp=0.0582 wall=0.1100 | c=3.02e+00 ym=7.35e+00 | gn=9.88 lr=5.0e-04 min_p=5.17 | 46.8s
+2026-12-23 11:39:08 | INFO    | [RANS_5e-4] ep 40/80 | tr=0.1796 va=0.4551 vaCpR2=0.7722 | vaR4Cp=0.0418 wall=0.1707 | c=2.71e+00 ym=6.68e+00 | gn=8.62 lr=2.5e-04 min_p=5.16 | 30.2s
+2026-12-23 11:42:36 | INFO    | [RANS_5e-4] ep 45/80 | tr=0.1752 va=0.5021 vaCpR2=0.7286 | vaR4Cp=0.0436 wall=0.1507 | c=2.35e+00 ym=6.48e+00 | gn=13.07 lr=2.5e-04 min_p=5.05 | 27.9s
+2026-12-23 11:45:10 | INFO    | [RANS_5e-4] ep 50/80 | tr=0.1612 va=0.5379 vaCpR2=0.6830 | vaR4Cp=0.0456 wall=0.1239 | c=2.26e+00 ym=6.30e+00 | gn=7.02 lr=1.3e-04 min_p=5.13 | 38.8s
+2026-12-23 11:47:30 | INFO    | [RANS_5e-4] ep 55/80 | tr=0.1610 va=0.4983 vaCpR2=0.6799 | vaR4Cp=0.0466 wall=0.1317 | c=2.21e+00 ym=5.73e+00 | gn=9.17 lr=6.3e-05 min_p=5.10 | 21.3s
+2026-12-23 11:47:50 | INFO    | [RANS_2e-3] ep 56/80 | tr=0.1564 va=0.5809 vaCpR2=0.5758 | vaR4Cp=0.0512 wall=0.1228 | c=2.03e+00 ym=5.45e+00 | gn=7.39 lr=6.3e-05 min_p=5.12 | 20.1s
+2026-12-23 11:48:07 | INFO    | Validation early stopping: no improvement for 18 epochs (best ep=32)
+2026-12-23 11:48:07 | INFO    | Training complete. epochs_run=57, best_ep=32, best_val_data=0.443384, early_stopped=True
+2026-12-23 11:48:14 | INFO    | Generating all visualizations ...
+2026-12-23 11:49:19 | INFO    | === Full Phase B.2 P6 COMPLETE in 1607.99 s (26.80 min) ===

@@ -1,0 +1,83 @@
+{
+  "timestamp_utc": "2026-12-22T16:16:32.533053+00:00",
+  "model_type": "Data-Assisted Compressible RANS + Total-Energy PINN (Frozen mu_t* Surrogate)",
+  "not_full_sa_pinn": true,
+  "omitted_physics": [
+    "Spalart-Allmaras nu_tilde transport equation (Phase B uses frozen Train-only mu_t* surrogate)",
+    "Spalart-Shur curvature correction f_r1 (curvature-correction? = #t in CAS, omitted in Phase B)",
+    "Isotropic Reynolds normal stress -2/3*rho*k*delta_ij (absent in 1-eq SA)"
+  ],
+  "seed": 42,
+  "hardware": {
+    "device": "cpu",
+    "cuda_available": false,
+    "cpu_count": 4,
+    "os": "Windows-11-10.0.26300-SP0"
+  },
+  "software": {
+    "python": "3.13.3 (tags/v3.13.3:6280bb5, Apr  8 2025, 14:47:33) [MSC v.1943 64 bit (AMD64)]",
+    "torch": "2.10.0+cpu",
+    "numpy": "2.4.2",
+    "pandas": "3.0.1",
+    "sklearn": "1.9.0",
+    "matplotlib": "3.10.8"
+  },
+  "constants": {
+    "L_ref": 0.435,
+    "U_ref": 102.0225,
+    "P_ref": 101325.0,
+    "T_ref": 288.0,
+    "rho_ref": 1.2257,
+    "mu_ref": 1.7894e-05,
+    "cp": 1006.429992675781,
+    "k_lam": 0.02419999986886978,
+    "Pr_t": 0.85,
+    "R_eff": 287.037903,
+    "Re_c": 3039918.7179361796,
+    "Pr_lam": 0.744175966385305,
+    "Pe_lam": 2262234.449652934,
+    "p_inf_star": 7.942194224265636,
+    "eos_coeff": 7.942181606084067,
+    "h_T_coeff": 27.847366818454326
+  },
+  "hyperparams": {
+    "warmup_epochs": 40,
+    "rans_epochs": 35,
+    "bs_data": 4096,
+    "bs_col": 512,
+    "steps_warm": 60,
+    "steps_rans": 40,
+    "init_lr_warm": 0.001,
+    "init_lr_rans": 0.0005,
+    "w_eos": 0.5,
+    "w_pde": 0.015,
+    "w_wall_ns": 0.25,
+    "w_wall_ad": 0.01,
+    "w_ff": 0.25,
+    "grad_clip": 5.0,
+    "col_bank_size": 60000,
+    "eval_col_size": 20000
+  },
+  "mut_surrogate_metrics": {
+    "train": {
+      "log1p_R2": 0.9893416119657756,
+      "log1p_RMSE": 0.07326388532028599,
+      "mu_eff_star_R2": 0.9774088892396824,
+      "mu_eff_star_relL2": 0.12827566862101836
+    },
+    "val": {
+      "log1p_R2": 0.9812907313796554,
+      "log1p_RMSE": 0.08295539685501904,
+      "mu_eff_star_R2": 0.9074000635190568,
+      "mu_eff_star_relL2": 0.19611600444971686
+    },
+    "test": {
+      "log1p_R2": 0.8149775999701303,
+      "log1p_RMSE": 0.27357555014810836,
+      "mu_eff_star_R2": 0.5699080938326035,
+      "mu_eff_star_relL2": 0.5398456793610059
+    }
+  },
+  "best_epoch": 67,
+  "total_runtime_s": 830.19
+}

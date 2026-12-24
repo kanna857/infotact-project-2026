@@ -1,0 +1,39 @@
+2026-12-23 09:09:55 | INFO    | === AeroTwin Phase B.2: Controlled Refinement Pilots ===
+2026-12-23 09:10:39 | INFO    | Collocation banks ready: train=40,000, eval=12,000
+2026-12-23 09:11:10 | INFO    | 
+================ EXPERIMENT: P1_alg_eos ================
+2026-12-23 09:11:10 | INFO    |   Config: {'name': 'P1_alg_eos', 'algebraic_eos': True, 'huber_pde': False, 'gradual_pde': False, 'fourier': False, 'w_pde_fixed': 0.015, 'w_wall_ns': 0.25, 'data_weights': [1.0, 1.0, 1.0, 1.0, 1.0]}
+2026-12-23 09:11:21 | INFO    |   [P1_alg_eos] ep  1/20 w=0e+00 | tr=0.7191 va=1.1420 | c=0.00e+00 xm=0.00e+00 ym=0.00e+00 en=0.00e+00 | wns=3.02e-01 gn=4.22 min_p=6.54 | 11.1s
+2026-12-23 09:12:41 | INFO    |   [P1_alg_eos] ep  8/20 w=0e+00 | tr=0.2717 va=0.8058 | c=0.00e+00 xm=0.00e+00 ym=0.00e+00 en=0.00e+00 | wns=1.84e-01 gn=4.43 min_p=5.25 | 20.3s
+2026-12-23 09:13:14 | INFO    |   [P1_alg_eos] ep  9/20 w=1e-02 | tr=0.5334 va=1.2537 | c=5.52e+00 xm=1.93e+00 ym=3.80e+01 en=5.32e+00 | wns=2.42e-01 gn=12.21 min_p=5.32 | 33.3s
+2026-12-23 09:15:42 | INFO    |   [P1_alg_eos] ep 13/20 w=1e-02 | tr=0.3680 va=1.3576 | c=4.36e-01 xm=4.58e-01 ym=1.64e+00 en=3.97e-01 | wns=1.67e-01 gn=1.89 min_p=6.60 | 37.0s
+2026-12-23 09:19:39 | INFO    |   [P1_alg_eos] ep 20/20 w=1e-02 | tr=0.3356 va=1.3486 | c=4.16e-01 xm=9.80e-01 ym=1.63e+00 en=3.76e-01 | wns=1.68e-01 gn=5.34 min_p=6.33 | 44.2s
+2026-12-23 09:20:06 | INFO    |   DONE P1_alg_eos (535.4s) | TEST Cp R2=-3.6737 VAL Cp R2=-1.0488 | TEST u* R2=0.2973 v* R2=0.6500 | LE Cp=[-2.04,-0.60] R2=0.1625 | wall |u*| mean=0.4049 | med R_cont=8.64e-02
+2026-12-23 09:20:06 | INFO    | 
+================ EXPERIMENT: P2_huber_pde ================
+2026-12-23 09:20:06 | INFO    |   Config: {'name': 'P2_huber_pde', 'algebraic_eos': False, 'huber_pde': True, 'gradual_pde': False, 'fourier': False, 'w_pde_fixed': 0.015, 'w_wall_ns': 0.25, 'data_weights': [1.0, 1.0, 1.0, 1.0, 1.0]}
+2026-12-23 09:20:10 | INFO    |   [P2_huber_pde] ep  1/20 w=0e+00 | tr=0.7070 va=1.1208 | c=0.00e+00 xm=0.00e+00 ym=0.00e+00 en=0.00e+00 | wns=2.97e-01 gn=3.34 min_p=6.17 | 4.4s
+2026-12-23 09:21:44 | INFO    |   [P2_huber_pde] ep  8/20 w=0e+00 | tr=0.2934 va=0.7354 | c=0.00e+00 xm=0.00e+00 ym=0.00e+00 en=0.00e+00 | wns=1.89e-01 gn=5.54 min_p=5.24 | 5.1s
+2026-12-23 09:22:47 | INFO    |   [P2_huber_pde] ep  9/20 w=1e-02 | tr=0.3154 va=0.9531 | c=7.37e-01 xm=4.52e-01 ym=2.83e+00 en=7.08e-01 | wns=1.89e-01 gn=2.24 min_p=5.40 | 62.9s
+2026-12-23 09:24:41 | INFO    |   [P2_huber_pde] ep 13/20 w=1e-02 | tr=0.2693 va=0.9562 | c=3.10e-01 xm=3.35e-01 ym=1.28e+00 en=2.87e-01 | wns=1.58e-01 gn=2.40 min_p=6.11 | 29.4s
+2026-12-23 09:28:12 | INFO    |   [P2_huber_pde] ep 20/20 w=1e-02 | tr=0.2498 va=0.9582 | c=2.36e-01 xm=3.63e-01 ym=1.12e+00 en=2.16e-01 | wns=1.52e-01 gn=3.08 min_p=6.01 | 45.1s
+2026-12-23 09:28:33 | INFO    |   DONE P2_huber_pde (507.2s) | TEST Cp R2=-0.7438 VAL Cp R2=-0.6441 | TEST u* R2=0.3766 v* R2=0.7975 | LE Cp=[-3.14,0.12] R2=0.4598 | wall |u*| mean=0.3375 | med R_cont=5.45e-02
+2026-12-23 09:28:33 | INFO    | 
+================ EXPERIMENT: P3_gradual_pde ================
+2026-12-23 09:28:33 | INFO    |   Config: {'name': 'P3_gradual_pde', 'algebraic_eos': False, 'huber_pde': False, 'gradual_pde': True, 'fourier': False, 'w_pde_fixed': 0.015, 'w_wall_ns': 0.25, 'data_weights': [1.0, 1.0, 1.0, 1.0, 1.0]}
+2026-12-23 09:28:50 | INFO    |   [P3_gradual_pde] ep  1/20 w=0e+00 | tr=0.7070 va=1.1208 | c=0.00e+00 xm=0.00e+00 ym=0.00e+00 en=0.00e+00 | wns=2.97e-01 gn=3.34 min_p=6.17 | 17.0s
+2026-12-23 09:29:44 | INFO    |   [P3_gradual_pde] ep  8/20 w=0e+00 | tr=0.2934 va=0.7354 | c=0.00e+00 xm=0.00e+00 ym=0.00e+00 en=0.00e+00 | wns=1.89e-01 gn=5.54 min_p=5.24 | 8.0s
+2026-12-23 09:30:13 | INFO    |   [P3_gradual_pde] ep  9/20 w=1e-05 | tr=0.2788 va=0.7014 | c=1.66e+01 xm=7.57e+00 ym=6.07e+02 en=1.55e+01 | wns=1.93e-01 gn=2.37 min_p=5.30 | 28.3s
+2026-12-23 09:32:18 | INFO    |   [P3_gradual_pde] ep 13/20 w=5e-04 | tr=0.2780 va=0.9244 | c=9.38e+00 xm=4.57e+00 ym=4.64e+01 en=8.91e+00 | wns=1.68e-01 gn=2.14 min_p=5.59 | 46.2s
+2026-12-23 09:36:26 | INFO    |   [P3_gradual_pde] ep 20/20 w=2e-03 | tr=0.2613 va=0.9045 | c=1.19e+00 xm=1.92e+00 ym=5.46e+00 en=9.91e-01 | wns=1.52e-01 gn=3.57 min_p=6.18 | 29.3s
+2026-12-23 09:36:56 | INFO    |   DONE P3_gradual_pde (502.7s) | TEST Cp R2=-1.2619 VAL Cp R2=0.2631 | TEST u* R2=0.2702 v* R2=0.7390 | LE Cp=[-4.54,0.39] R2=0.8288 | wall |u*| mean=0.3481 | med R_cont=4.93e-02
+2026-12-23 09:36:56 | INFO    | 
+================ EXPERIMENT: P4_combined_b2 ================
+2026-12-23 09:36:56 | INFO    |   Config: {'name': 'P4_combined_b2', 'algebraic_eos': True, 'huber_pde': True, 'gradual_pde': True, 'fourier': True, 'w_pde_fixed': 0.002, 'w_wall_ns': 1.0, 'data_weights': [1.0, 1.0, 1.5, 3.0, 0.5]}
+2026-12-23 09:37:16 | INFO    |   [P4_combined_b2] ep  1/20 w=0e+00 | tr=0.6318 va=1.1020 | c=0.00e+00 xm=0.00e+00 ym=0.00e+00 en=0.00e+00 | wns=9.97e-02 gn=3.93 min_p=5.66 | 19.9s
+2026-12-23 09:38:28 | INFO    |   [P4_combined_b2] ep  8/20 w=0e+00 | tr=0.1964 va=0.6567 | c=0.00e+00 xm=0.00e+00 ym=0.00e+00 en=0.00e+00 | wns=4.29e-02 gn=3.56 min_p=5.04 | 16.8s
+2026-12-23 09:39:07 | INFO    |   [P4_combined_b2] ep  9/20 w=1e-05 | tr=0.2319 va=0.6328 | c=2.62e+00 xm=5.69e+00 ym=7.01e+00 en=2.63e+00 | wns=7.56e-02 gn=4.24 min_p=4.89 | 39.2s
+2026-12-23 09:40:59 | INFO    |   [P4_combined_b2] ep 13/20 w=5e-04 | tr=0.1712 va=0.6343 | c=2.42e+00 xm=7.18e+00 ym=6.78e+00 en=2.45e+00 | wns=3.50e-02 gn=2.98 min_p=5.04 | 26.3s
+2026-12-23 09:44:06 | INFO    |   [P4_combined_b2] ep 20/20 w=2e-03 | tr=0.1681 va=0.6580 | c=7.83e-01 xm=3.68e+00 ym=3.44e+00 en=7.69e-01 | wns=4.32e-02 gn=6.28 min_p=5.11 | 22.8s
+2026-12-23 09:44:12 | INFO    |   DONE P4_combined_b2 (436.3s) | TEST Cp R2=-8.8280 VAL Cp R2=0.4070 | TEST u* R2=-2.6394 v* R2=-1.1174 | LE Cp=[-5.24,0.52] R2=0.8491 | wall |u*| mean=0.1487 | med R_cont=2.88e-01
+2026-12-23 09:44:33 | INFO    | === All 4 Phase B.2 pilots & report saved cleanly! Top pilot: P3_gradual_pde ===
